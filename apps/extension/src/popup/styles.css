@@ -1369,7 +1369,7 @@ a {
   white-space: nowrap;
 }
 .abox-row input::placeholder,
-.abox-out.empty {
+.abox-out.none {
   color: var(--text-3);
 }
 .tokbtn {
@@ -1797,57 +1797,6 @@ body.panel .nftgrid {
   }
 }
 
-/* winter (Settings, Appearance, "Winter theme"): slow snow over Home */
-.app.winter {
-  position: relative;
-}
-/* the flakes: tiny, slow, never in the way of a click; the capsules (positioned, later in the page) stay in front */
-.snow {
-  position: absolute;
-  inset: 0;
-  overflow: hidden;
-  pointer-events: none;
-}
-.snow i {
-  position: absolute;
-  top: -8px;
-  left: var(--x);
-  width: var(--s);
-  height: var(--s);
-  border-radius: 50%;
-  background: rgba(12, 12, 12, 0.18);
-  opacity: var(--o);
-  animation:
-    snow-fall var(--d) linear var(--p) infinite,
-    snow-sway var(--w) ease-in-out var(--p) infinite alternate;
-}
-@keyframes snow-fall {
-  to {
-    transform: translateY(calc(600px / var(--ui-scale, 1) + 16px));
-  }
-}
-body.wide .snow i,
-body.panel .snow i {
-  animation-name: snow-fall-tall, snow-sway;
-}
-@keyframes snow-fall-tall {
-  to {
-    transform: translateY(calc(100vh / var(--ui-scale, 1) + 16px));
-  }
-}
-@keyframes snow-sway {
-  from {
-    translate: calc(var(--dx) * -1) 0;
-  }
-  to {
-    translate: var(--dx) 0;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .snow {
-    display: none;
-  }
-}
 .ok {
   color: var(--ink);
 }
@@ -2001,4 +1950,35 @@ body.panel .snow i {
 }
 .hero {
   align-items: center;
+}
+
+/* Geist Mono capitals sit about a pixel high in their line box: the label moves down to the middle of the pill */
+.btn,
+.btn.small {
+  padding-top: 0.14em;
+}
+.seg.ranges button {
+  padding-top: calc(7px + 0.07em);
+  padding-bottom: calc(7px - 0.07em);
+}
+.pfoot .seg.ranges button {
+  padding-top: calc(3px + 0.07em);
+  padding-bottom: calc(3px - 0.07em);
+}
+
+/* swap details: the rate reads either way round, a tap turns it */
+.ratebtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 450;
+  text-align: right;
+}
+.ratebtn svg {
+  color: var(--text-3);
+  flex: none;
+}
+.ratebtn:hover svg {
+  color: var(--text);
 }

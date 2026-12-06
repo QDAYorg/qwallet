@@ -5,7 +5,7 @@ export type Level = 'ok' | 'info' | 'warn' | 'danger' | 'block'
 export type ChainKind = 'solana' | 'evm' | 'bitcoin' | 'tron' | 'ton' | 'zcash'
 
 export interface Settings {
-  /** false = test networks (default), true = real money */
+  /** true = real money (default), false = test networks */
   mainnet: boolean
   mainnetEnabled: boolean
   autoLockMinutes: number
@@ -26,8 +26,6 @@ export interface Settings {
   uiScale: number
   /** hide coins worth less than $1 on the home screen */
   hideSmall: boolean
-  /** «Winter theme»: the user's own choice; unset = on from 1 December to 28 February */
-  winter?: boolean
   /** the toolbar button opens the wallet as Chrome's side panel instead of a popup */
   sidePanel: boolean
 }
@@ -44,9 +42,10 @@ export interface CustomChain {
   llama?: string
 }
 
+// a new install opens on mainnet; test networks are one switch away in settings
 export const DEFAULT_SETTINGS: Settings = {
-  mainnet: false,
-  mainnetEnabled: false,
+  mainnet: true,
+  mainnetEnabled: true,
   autoLockMinutes: 15,
   limits: {
     'sol:SOL': '1000000000',
@@ -58,7 +57,7 @@ export const DEFAULT_SETTINGS: Settings = {
     'ton:TON': '50000000000',
     'zcash:ZEC': '50000000'
   },
-  evmChainId: 11155111,
+  evmChainId: 1,
   localnet: false,
   customChains: [],
   hiddenChains: [],

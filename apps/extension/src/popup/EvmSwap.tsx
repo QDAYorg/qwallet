@@ -10,6 +10,7 @@ import { evmChain } from '@qwallet/core/evm/chains'
 import { swapTokens } from '@qwallet/core/evm/swapList'
 import { canSwapFrom, etaText, isEvmAddress, matchesToken, swapKey, SWAP_EVM_CHAINS, usdText, type SwapToken } from '@qwallet/core/evm/swapTokens'
 import type { SwapHit } from '@qwallet/core/evm/swapSearch'
+import type { JupQuoteView } from '@qwallet/core/sol/jupiter'
 import { bg, type Asset, type Preview, type WalletState } from '../shared'
 import type { QuoteView } from '../evmswap'
 import { swapFromKey } from './swapLinks'
@@ -28,6 +29,8 @@ const SLIPPAGES = ['0.001', '0.003', '0.005', '0.01', '0.02', '0.03']
 const errText = (e: unknown) => String((e as Error)?.message || e)
 const trim = (ui: string) => (ui.includes('.') ? ui.replace(/(\.\d{0,6})\d*$/, '$1').replace(/0+$/, '').replace(/\.$/, '') : ui)
 const fmt = (x: string | number) => (Number(x) >= 1 ? trim(Number(x).toFixed(4)) : trim(String(x)))
+/** A rate with enough digits to mean something: 2,450.12 / 3.5012 / 0.0004081 */
+const rateText = (x: number) => (x >= 1000 ? x.toLocaleString('en-US', { maximumFractionDigits: 2 }) : x >= 1 ? trim(x.toFixed(4)) : trim(x.toFixed(Math.min(12, 3 - Math.floor(Math.log10(x))))))
 const money = (n: number) => n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 })
 const netName = (t: Pick<SwapToken, 'chain' | 'chainId'>) => (t.chain === 'solana' ? 'Solana' : evmChain(t.chainId!)?.name || `Network ${t.chainId}`)
 const netKey = (t: Pick<SwapToken, 'chain' | 'chainId'>) => (t.chain === 'solana' ? 'solana' : String(t.chainId))
@@ -46,19 +49,29 @@ function defaultTo(from: SwapToken): SwapToken {
   return list.find((t) => t.symbol === 'USDC' && swapKey(t) !== swapKey(from)) || list[0]
 }
 
-type Quote = { kind: 'lifi'; v: QuoteView } | { kind: 'jup'; out: string; impact: number }
+type Quote = { kind: 'lifi'; v: QuoteView } | ({ kind: 'jup' } & JupQuoteView)
 
 export function SwapScreen({ s, assets, back, initialFrom, ui }: { s: WalletState; assets: Asset[]; back: () => void; initialFrom?: string; ui: SwapUi }) {
   const { Page, Note, AmountBox, Confirm, Dropdown } = ui
   const mainnet = s.settings.mainnet
-  // what can be given: own coins on Solana and on EVM networks that LI.FI serves and whose nodes can simulate
+  // money moves only from and to this wallet's own addresses
+  const can = { evm: !!s.evm && s.kind !== 'watch', sol: !!s.sol && s.kind !== 'watch' }
+  // own coins that can be given: on Solana and on EVM networks that LI.FI serves and whose nodes can simulate
   const held = useMemo(() => assets.filter((a) => (a.chain === 'solana' || a.chain === 'evm') && BigInt(a.amount) > 0n && canSwapFrom(tokenOf(a))).sort((x, y) => (y.usd || 0) - (x.usd || 0)), [assets])
-  const [fromKey, setFromKey] = useState(() => (initialFrom && held.some((a) => swapFromKey(a) === initialFrom) ? initialFrom : held[0] ? swapFromKey(held[0]) : ''))
-  const fromAsset = held.find((a) => swapFromKey(a) === fromKey)
-  const from = fromAsset ? tokenOf(fromAsset) : undefined
+  // «You pay» lists every token of those networks, held or not: any pair can be quoted, only a swap needs the funds
+  const fromNets = [...(can.sol ? ['solana'] : []), ...(can.evm ? SWAP_EVM_CHAINS.filter((id) => evmChain(id) && canSwapFrom({ chain: 'evm', chainId: id })).map(String) : [])]
+  const [from, setFrom] = useState<SwapToken | undefined>(() => {
+    const a = (initialFrom && held.find((x) => swapFromKey(x) === initialFrom)) || held[0]
+    if (a) return tokenOf(a)
+    return fromNets.length ? swapTokens(fromNets[0] === 'solana' ? 'solana' : Number(fromNets[0]))[0] : undefined
+  })
+  const fromKey = from ? swapKey(from) : ''
+  const fromAsset = from && assets.find((a) => (a.chain === 'solana' || a.chain === 'evm') && swapFromKey(a) === fromKey)
   const [to, setTo] = useState<SwapToken | undefined>(() => (from ? defaultTo(from) : undefined))
   const [amount, setAmount] = useState('')
   const [slippage, setSlippage] = useState('0.005')
+  /** the rate row reads «1 to-coin = x from-coin» after a tap */
+  const [inverse, setInverse] = useState(false)
   const [quote, setQuote] = useState<Quote | null>(null)
   const [quoting, setQuoting] = useState(false)
   const [pick, setPick] = useState<null | 'from' | 'to'>(null)
@@ -69,8 +82,6 @@ export function SwapScreen({ s, assets, back, initialFrom, ui }: { s: WalletStat
   const [busy, setBusy] = useState(false)
   const refreshes = useRef(0)
   const jupiter = from?.chain === 'solana' && to?.chain === 'solana'
-  // money arrives only at this wallet's own address in that network
-  const can = { evm: !!s.evm && s.kind !== 'watch', sol: !!s.sol && s.kind !== 'watch' }
 
   useEffect(() => void bg<number>('evmswap:slippage').then((v) => setSlippage(String(v)), () => undefined), [])
   // «You get» follows a new «You pay» only when it cannot stay: the same token, or a network without an address here
@@ -85,7 +96,8 @@ export function SwapScreen({ s, assets, back, initialFrom, ui }: { s: WalletStat
       return false
     }
   })()
-  const tooMuch = !!fromAsset && valid && Number(amount) > Number(fromAsset.ui)
+  // the quote is shown either way; only the swap itself needs the balance
+  const tooMuch = valid && Number(amount) > Number(fromAsset?.ui || 0)
   useEffect(() => {
     setQuote(null)
     setErr('')
@@ -94,7 +106,7 @@ export function SwapScreen({ s, assets, back, initialFrom, ui }: { s: WalletStat
     let live = true
     const h = setTimeout(() => {
       const p: Promise<Quote> = jupiter
-        ? bg<{ out: string; impact: number }>('quote', { inputMint: from.id, outputMint: to.id === 'SOL' ? WSOL : to.id, amount, decimals: from.decimals, outDecimals: to.decimals }).then((r) => ({ kind: 'jup', ...r }))
+        ? bg<JupQuoteView>('quote', { inputMint: from.id, outputMint: to.id === 'SOL' ? WSOL : to.id, amount, decimals: from.decimals, outDecimals: to.decimals }).then((r) => ({ kind: 'jup', ...r }))
         : bg<QuoteView>('evmswap:quote', { from, to, amount, slippage: Number(slippage) }).then((v) => ({ kind: 'lifi', v }))
       p.then((q) => live && setQuote(q), (e) => live && setErr(errText(e))).finally(() => live && setQuoting(false))
     }, 500)
@@ -160,48 +172,45 @@ export function SwapScreen({ s, assets, back, initialFrom, ui }: { s: WalletStat
 
   if (preview)
     return <Confirm key={preview.id} p={preview} back={() => (void bg('reject', { id: preview.id }), setPreview(null))} done={back} onDecided={step === 'approve' ? () => void afterApproval(preview.id) : undefined} />
-  if (pick === 'from')
+  if (pick === 'from' && fromNets.length)
     return (
-      <Page title="You pay" back={() => setPick(null)}>
-        <div className="list">
-          {held.map((a) => (
-            <div className="item" key={swapFromKey(a)} onClick={() => (setFromKey(swapFromKey(a)), setPick(null))}>
-              <TokenIcon symbol={a.symbol} icon={a.icon} chain={a.chain} chainId={a.chainId} />
-              <div className="grow">
-                <div className="name">{a.symbol}</div>
-                <div className="meta">{a.chainName}</div>
-              </div>
-              <div className="val">
-                <b>{trim(a.ui)}</b>
-                {a.usd !== undefined && <span className="dim">${money(a.usd)}</span>}
-              </div>
-            </div>
-          ))}
-        </div>
-        {!held.length && <div className="empty">No coins to swap on the networks where swaps work.</div>}
-      </Page>
+      <TokenPicker
+        title="You pay"
+        nets={from?.chain === 'solana' ? fromNets : [...fromNets.filter((n) => n !== 'solana'), ...fromNets.filter((n) => n === 'solana')]}
+        start={from ? netKey(from) : fromNets[0]}
+        held={assets}
+        ui={ui}
+        back={() => setPick(null)}
+        onPick={(t) => (setFrom(t), setPick(null))}
+      />
     )
-  if (pick === 'to' && from)
-    return <Receive from={from} current={to} held={assets} can={can} ui={ui} back={() => setPick(null)} onPick={(t) => (setTo(t), setPick(null))} />
+  if (pick === 'to' && from) {
+    // Solana (Jupiter inside it, LI.FI from EVM) and every LI.FI EVM network, where this wallet has an address
+    const evmNets = can.evm ? SWAP_EVM_CHAINS.filter((id) => evmChain(id)).map(String) : []
+    const solNet = can.sol || from.chain === 'solana' ? ['solana'] : []
+    const nets = from.chain === 'solana' ? [...solNet, ...evmNets] : [...evmNets, ...solNet]
+    return <TokenPicker title="You get" nets={nets} start={to && nets.includes(netKey(to)) ? netKey(to) : netKey(from)} exclude={fromKey} held={assets} ui={ui} back={() => setPick(null)} onPick={(t) => (setTo(t), setPick(null))} />
+  }
 
   const price = fromAsset && fromAsset.usd !== undefined && Number(fromAsset.ui) > 0 ? fromAsset.usd / Number(fromAsset.ui) : undefined
   const out = quote ? (quote.kind === 'jup' ? fmt(quote.out) : quote.v.out) : quoting ? '…' : ''
   const rate = quote && Number(amount) ? Number(quote.kind === 'jup' ? quote.out : quote.v.out) / Number(amount) : undefined
-  const back2 = to && held.find((a) => swapFromKey(a) === swapKey(to))
+  const canFlip = !!from && !!to && fromNets.includes(netKey(to))
   const flip = () => {
-    if (!from || !back2) return
-    setFromKey(swapFromKey(back2))
+    if (!from || !to || !canFlip) return
+    setFrom(to)
     setTo(from)
     setAmount(out && out !== '…' ? out : '')
   }
   const lifi = quote?.kind === 'lifi' ? quote.v : null
+  const payUsd = price && Number(amount) ? Number(amount) * price : lifi?.fromUsd
   return (
     <Page
       title="Swap"
       back={back}
       footer={
         <button className="btn primary" disabled={!mainnet || busy || !!waiting || !quote || tooMuch || !!lifi?.blocked} onClick={go}>
-          {!mainnet ? 'Mainnet only' : waiting ? 'Waiting for the network…' : busy ? 'Preparing swap…' : !valid ? 'Enter an amount' : tooMuch ? 'Not enough funds' : quoting ? 'Finding the best rate…' : 'Review swap'}
+          {!mainnet ? 'Mainnet only' : waiting ? 'Waiting for the network…' : busy ? 'Preparing swap…' : !valid ? 'Enter an amount' : quoting ? 'Finding the best rate…' : tooMuch ? `Not enough ${from?.symbol || 'funds'}` : 'Review swap'}
         </button>
       }
     >
@@ -211,20 +220,22 @@ export function SwapScreen({ s, assets, back, initialFrom, ui }: { s: WalletStat
           value={amount}
           onChange={setAmount}
           token={from ? { symbol: from.symbol, icon: from.icon, chain: from.chain, chainId: from.chainId } : undefined}
-          onToken={held.length ? () => setPick('from') : undefined}
-          left={price && Number(amount) ? `≈ $${money(Number(amount) * price)}` : from ? netName(from) : ''}
+          onToken={fromNets.length ? () => setPick('from') : undefined}
+          left={payUsd && Number(amount) ? `≈ $${money(payUsd)}` : from ? netName(from) : ''}
           right={
-            fromAsset && (
+            from && (
               <>
-                {trim(fromAsset.ui)} {fromAsset.symbol}
-                <button className="linkbtn" onClick={() => setAmount(maxOf(fromAsset))}>
-                  Max
-                </button>
+                {fromAsset ? trim(fromAsset.ui) : '0'} {from.symbol}
+                {fromAsset && BigInt(fromAsset.amount) > 0n && (
+                  <button className="linkbtn" onClick={() => setAmount(maxOf(fromAsset))}>
+                    Max
+                  </button>
+                )}
               </>
             )
           }
         />
-        <button className="flip" onClick={flip} disabled={!back2} aria-label="Reverse">
+        <button className="flip" onClick={flip} disabled={!canFlip} aria-label="Reverse">
           {I.flip(18, 'bold')}
         </button>
         <AmountBox
@@ -233,12 +244,23 @@ export function SwapScreen({ s, assets, back, initialFrom, ui }: { s: WalletStat
           readOnly
           token={to ? { symbol: to.symbol, icon: to.icon, chain: to.chain, chainId: to.chainId } : undefined}
           onToken={from ? () => setPick('to') : undefined}
-          left={lifi?.toUsd ? `≈ $${money(lifi.toUsd)}` : rate ? `1 ${from?.symbol} ≈ ${fmt(rate)} ${to?.symbol}` : to ? netName(to) : ''}
+          left={lifi?.toUsd ? `≈ $${money(lifi.toUsd)}` : to ? netName(to) : ''}
           right={to && from && netKey(to) !== netKey(from) ? `to ${netName(to)}` : quote?.kind === 'jup' && quote.impact > 0.005 ? <span className={quote.impact > 0.02 ? 'neg' : ''}>Price impact {(quote.impact * 100).toFixed(1)}%</span> : undefined}
         />
       </div>
       {mainnet && from && to && (
         <div className="kv" style={{ background: 'none', border: 0, padding: '2px 4px', gridTemplateColumns: '120px 1fr', alignItems: 'center' }}>
+          {rate !== undefined && rate > 0 && (
+            <>
+              <span>Rate</span>
+              <span>
+                <button className="linkbtn ratebtn" onClick={() => setInverse((v) => !v)} title="Show the other way round">
+                  {inverse ? `1 ${to.symbol} ≈ ${rateText(1 / rate)} ${from.symbol}` : `1 ${from.symbol} ≈ ${rateText(rate)} ${to.symbol}`}
+                  {I.flip(13, 'bold')}
+                </button>
+              </span>
+            </>
+          )}
           {lifi && (
             <>
               <span>Minimum</span>
@@ -259,8 +281,24 @@ export function SwapScreen({ s, assets, back, initialFrom, ui }: { s: WalletStat
           )}
           {jupiter ? (
             <>
+              {quote?.kind === 'jup' && quote.min && (
+                <>
+                  <span>Minimum</span>
+                  <span>
+                    {fmt(quote.min)} {to.symbol}
+                  </span>
+                </>
+              )}
               <span>Route</span>
-              <span>Jupiter</span>
+              <span>{quote?.kind === 'jup' ? `Jupiter: ${quote.route}` : 'Jupiter'}</span>
+              {quote?.kind === 'jup' && (quote.networkSol !== undefined || quote.feePct !== undefined) && (
+                <>
+                  <span>Fees</span>
+                  <span>{[quote.networkSol !== undefined ? `network ${+quote.networkSol.toPrecision(2)} SOL` : '', quote.feePct ? `Jupiter ${+quote.feePct.toFixed(2)}%` : ''].filter(Boolean).join(' + ') || 'none'}</span>
+                </>
+              )}
+              <span>Slippage</span>
+              <span>{quote?.kind === 'jup' && quote.slippage !== undefined ? `Auto, ${+(quote.slippage * 100).toFixed(2)}%` : 'Auto'}</span>
             </>
           ) : (
             <>
@@ -272,9 +310,6 @@ export function SwapScreen({ s, assets, back, initialFrom, ui }: { s: WalletStat
           )}
         </div>
       )}
-      {waiting && <Note>{waiting}</Note>}
-      {!mainnet && <Note>Swaps work only on mainnet. You can turn it on in settings.</Note>}
-      {mainnet && !held.length && <Note>No coins to swap. Swaps work from Solana and EVM networks: Ethereum, Base, Arbitrum, Optimism, Polygon, BNB Chain, HyperEVM, Gnosis.</Note>}
       {!jupiter && Number(slippage) > 0.01 && <Note level="warn">High slippage: the rate can move {+(Number(slippage) * 100).toFixed(1)}% against you</Note>}
       {lifi?.blocked && <Note level="block">{lifi.blocked}</Note>}
       {err && <Note level="block">{err}</Note>}
@@ -282,19 +317,18 @@ export function SwapScreen({ s, assets, back, initialFrom, ui }: { s: WalletStat
   )
 }
 
-/** «You get»: the network, then own tokens there, the common ones, and on Solana the ones trading now; search. */
-function Receive({ from, current, held, can, ui, back, onPick }: { from: SwapToken; current?: SwapToken; held: Asset[]; can: { evm: boolean; sol: boolean }; ui: SwapUi; back: () => void; onPick: (t: SwapToken) => void }) {
+/**
+ * «You pay» and «You get»: the network, then own tokens there, the common ones, and on Solana the ones trading now;
+ * search. Tokens are listed whether this wallet holds them or not.
+ */
+function TokenPicker({ title, nets, start, exclude, held, ui, back, onPick }: { title: string; nets: string[]; start: string; exclude?: string; held: Asset[]; ui: SwapUi; back: () => void; onPick: (t: SwapToken) => void }) {
   const { Page, Dropdown } = ui
-  // Solana (Jupiter inside it, LI.FI from EVM) and every LI.FI EVM network, where this wallet has an address
-  const evmNets = can.evm ? SWAP_EVM_CHAINS.filter((id) => evmChain(id)).map(String) : []
-  const solNet = can.sol || from.chain === 'solana' ? ['solana'] : []
-  const nets = from.chain === 'solana' ? [...solNet, ...evmNets] : [...evmNets, ...solNet]
-  const [net, setNet] = useState(() => (current && nets.includes(netKey(current)) ? netKey(current) : netKey(from)))
+  const [net, setNet] = useState(() => (nets.includes(start) ? start : nets[0]))
   const [q, setQ] = useState('')
   const [found, setFound] = useState<SwapHit[] | null>(null)
   const [top, setTop] = useState<SwapToken[]>([])
   const sol = net === 'solana'
-  const fromKey = swapKey(from)
+  const fromKey = exclude
   useEffect(() => {
     setTop([])
     if (!sol) return
@@ -345,7 +379,7 @@ function Receive({ from, current, held, can, ui, back, onPick }: { from: SwapTok
   const shown = (l: SwapHit[]) => uniq(l).filter((t) => swapKey(t) !== fromKey)
   const mineKeys = new Set(mine.map(swapKey))
   return (
-    <Page title="You get" back={back}>
+    <Page title={title} back={back}>
       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 12 }}>
         <span className="dim">Network</span>
         <Dropdown value={net} options={nets.map((n) => ({ value: n, label: n === 'solana' ? 'Solana' : evmChain(Number(n))!.name, icon: n === 'solana' ? networkLogo('solana') : networkLogo('evm', Number(n)) }))} onChange={(v) => (setNet(v), setQ(''))} />

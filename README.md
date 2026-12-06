@@ -76,7 +76,7 @@ npm test
 npm run build:extension
 ```
 
-**Extension.** Open `chrome://extensions`, turn on Developer mode, choose *Load unpacked* and pick `apps/extension/dist`. The wallet starts on test networks; turn on mainnet in Settings.
+**Extension.** Open `chrome://extensions`, turn on Developer mode, choose *Load unpacked* and pick `apps/extension/dist`. The wallet opens on mainnet; test networks are in Settings.
 
 **Android.** Run `npm install` in `apps/android`, then on Windows, from the repository root:
 

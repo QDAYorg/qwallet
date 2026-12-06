@@ -18,7 +18,8 @@ function chromeStub() {
     clear: async () => m.clear(),
     setAccessLevel: async () => undefined
   })
-  const local = new Map<string, unknown>()
+  // these tests run on test networks; a new install opens on mainnet
+  const local = new Map<string, unknown>([['settings', { mainnet: false, mainnetEnabled: false, evmChainId: 11155111 }]])
   const session = new Map<string, unknown>()
   const windows: string[] = []
   let listener: (m: unknown, sender: unknown, reply: (r: any) => void) => void = () => undefined

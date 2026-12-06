@@ -24,7 +24,6 @@ import type { DefiState } from '@qwallet/core/defiview'
 import type { DefiActs, DefiView } from './DeFi'
 import { connectedAgo, dappOf } from '@qwallet/core/dapps'
 import { HOME_DEFI_TTL, useDefi } from './defi-data'
-import { flakes, winterOn } from '@qwallet/core/winter'
 const SwapScreen = lazy(() => import('./EvmSwap').then((m) => ({ default: m.SwapScreen })))
 const NftScreen = lazy(() => import('./Nfts').then((m) => ({ default: m.NftScreen })))
 
@@ -503,10 +502,8 @@ function Home({ s, reload }: { s: WalletState; reload: () => void }) {
       </div>
     </div>
   )
-  const winter = winterOn(s.settings.winter)
   return (
-    <div className={`app${winter ? ' winter' : ''}`}>
-      {winter && tab === 'home' && <Snowfall />}
+    <div className="app">
       <div className="bar">
         <button className="acct" onClick={() => setSheet({ kind: 'accounts' })} title="Wallets on this phrase">
           <Avatar n={s.account} kind={s.kind} />
@@ -553,10 +550,14 @@ function Home({ s, reload }: { s: WalletState; reload: () => void }) {
             {empty ? (
               <div className="empty">
                 <div>Nothing here yet. Top up your wallet and your coins will show up here.</div>
-                <div className="row2" style={{ width: '100%' }}>
-                  <button className="btn small" onClick={() => setSheet({ kind: 'receive' })}>Show address</button>
-                  {!s.settings.mainnet && s.sol ? <button className="btn small" onClick={() => bg('airdrop').then(load, (e) => setErr(errText(e)))}>Test SOL</button> : <span />}
-                </div>
+                {!s.settings.mainnet && s.sol ? (
+                  <div className="row2" style={{ width: '100%' }}>
+                    <button className="btn small" onClick={() => setSheet({ kind: 'receive' })}>Show address</button>
+                    <button className="btn small" onClick={() => bg('airdrop').then(load, (e) => setErr(errText(e)))}>Test SOL</button>
+                  </div>
+                ) : (
+                  <button className="btn small" style={{ alignSelf: 'center' }} onClick={() => setSheet({ kind: 'receive' })}>Show address</button>
+                )}
               </div>
             ) : (
               <>
@@ -1062,29 +1063,6 @@ function Networks() {
 }
 
 /* ---------------- wallets on one phrase ---------------- */
-/** Winter: slow snow behind Home (pure CSS; hidden when the system asks for less motion). */
-const FLAKES = flakes(30)
-const Snowfall = () => (
-  <div className="snow" aria-hidden="true">
-    {FLAKES.map((f, i) => (
-      <i
-        key={i}
-        style={
-          {
-            '--x': `${(f.x * 100).toFixed(2)}%`,
-            '--s': `${f.size}px`,
-            '--o': f.opacity,
-            '--d': `${(60 / f.speed).toFixed(2)}s`,
-            '--p': `${(-f.phase * 60 / f.speed).toFixed(2)}s`,
-            '--w': `${(30 / f.sway).toFixed(2)}s`,
-            '--dx': `${f.drift}px`
-          } as React.CSSProperties
-        }
-      />
-    ))}
-  </div>
-)
-
 const Avatar = ({ n, size = 26, kind }: { n: number; size?: number; kind?: WalletState['kind'] }) => (
   <span className="avatar" style={{ width: size, height: size, fontSize: size * 0.42 }}>
     {kind === 'imported' || kind === 'watch' ? avatarIcon(kind, size) : n + 1}
@@ -1283,7 +1261,7 @@ function AmountBox({ label, value, onChange, readOnly, token, onToken, left, rig
       <div className="abox-lbl">{label}</div>
       <div className="abox-row">
         {readOnly ? (
-          <div className={`abox-out${value ? '' : ' empty'}`}>{value || '0'}</div>
+          <div className={`abox-out${value ? '' : ' none'}`}>{value || '0'}</div>
         ) : (
           <input inputMode="decimal" placeholder="0" value={value} onChange={(e) => onChange?.(e.target.value.replace(',', '.'))} aria-label={label} autoFocus />
         )}
@@ -1933,11 +1911,6 @@ function Settings({ s, reload, root = 0 }: { s: WalletState; reload: () => void;
               <div className="dim">Coins worth under $1</div>
             </div>
             <button className={`switch${st.hideSmall ? ' on' : ''}`} aria-label="Hide small balances" onClick={() => patch({ hideSmall: !st.hideSmall })} />
-          </div>
-          <div className="opt">
-            {I.snow(18)}
-            <div className="grow t">Winter theme</div>
-            <button className={`switch${winterOn(st.winter) ? ' on' : ''}`} aria-label="Winter theme" onClick={() => patch({ winter: !winterOn(st.winter) })} />
           </div>
           <div className="opt">
             {I.sidebar(18)}

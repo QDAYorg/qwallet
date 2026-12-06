@@ -8,8 +8,6 @@ import { useEffect, useMemo, useRef, useState, type ComponentRef, type ReactNode
 import * as LocalAuth from 'expo-local-authentication'
 import { ActivityIndicator, AppState, BackHandler, Image, PanResponder, Pressable, RefreshControl, ScrollView, TextInput, View } from 'react-native'
 import { splitHome } from '@qwallet/core/holdings'
-import { winterOn } from '@qwallet/core/winter'
-import { Snowfall } from './src/snow'
 import { HOME_DEFI_TTL, useDefi } from './src/defi-data'
 import { prefetchEntries, useCostBasis } from './src/costbasis'
 import { profitOf } from '@qwallet/core/positions/costbasis'
@@ -548,11 +546,8 @@ function Home({ s, reload }: { s: Store; reload: () => void }) {
       </View>
     </Pressable>
   )
-  const winter = winterOn(s.settings.winter)
   return (
     <View style={{ flex: 1 }}>
-      {/* winter: slow snow behind Home's content, only while Home is on screen */}
-      <Snowfall on={winter && tab === 'home'} />
       {/* the browser tab gives the page this room: no wallet header there */}
       {tab !== 'browser' ? (
       <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, paddingHorizontal: PAD, height: 56 }}>
@@ -1960,13 +1955,6 @@ function Settings({ s, reload, start = 'main', onBack, root = 0 }: { s: Store; r
             <Dim>Coins worth under $1</Dim>
           </View>
           <Toggle on={st.hideSmall} onPress={() => set((x) => void (x.settings.hideSmall = !x.settings.hideSmall))} />
-        </Row>
-        <Row>
-          <Icon name="snow" size={20} color={C.text3} />
-          <T w="m" style={{ flex: 1 }}>
-            Winter theme
-          </T>
-          <Toggle on={winterOn(st.winter)} onPress={() => set((x) => void (x.settings.winter = !winterOn(x.settings.winter)))} />
         </Row>
       </Group>
       <Group title="About">

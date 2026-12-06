@@ -42,7 +42,6 @@ import {
   Search,
   Settings,
   ShieldCheck,
-  Snowflake,
   Star,
   Trash2,
   TriangleAlert,
@@ -130,12 +129,11 @@ const ICONS: Record<string, LucideIcon> = {
   images: Images,
   words: ListOrdered,
   card: CreditCard,
-  snow: Snowflake,
   chart: ChartLine,
   search: Search,
   expand: Maximize
 }
-export type IconName = 'send' | 'receive' | 'swap' | 'home' | 'layers' | 'clock' | 'gear' | 'copy' | 'check' | 'back' | 'next' | 'external' | 'x' | 'shield' | 'alert' | 'globe' | 'book' | 'key' | 'finger' | 'trash' | 'flip' | 'down' | 'dots' | 'eye' | 'eyeOff' | 'pencil' | 'plus' | 'star' | 'download' | 'plug' | 'refresh' | 'info' | 'lock' | 'zoom' | 'network' | 'images' | 'words' | 'card' | 'snow' | 'chart' | 'search' | 'expand'
+export type IconName = 'send' | 'receive' | 'swap' | 'home' | 'layers' | 'clock' | 'gear' | 'copy' | 'check' | 'back' | 'next' | 'external' | 'x' | 'shield' | 'alert' | 'globe' | 'book' | 'key' | 'finger' | 'trash' | 'flip' | 'down' | 'dots' | 'eye' | 'eyeOff' | 'pencil' | 'plus' | 'star' | 'download' | 'plug' | 'refresh' | 'info' | 'lock' | 'zoom' | 'network' | 'images' | 'words' | 'card' | 'chart' | 'search' | 'expand'
 export function Icon({ name, size = 20, color = C.text2, weight = 'regular' }: { name: IconName; size?: number; color?: string; weight?: 'regular' | 'bold' | 'fill' }) {
   const I = ICONS[name]
   return <I size={sc(size)} color={color} strokeWidth={weight === 'regular' ? 1.75 : 2.4} />
@@ -186,7 +184,8 @@ export function Btn({ title, onPress, primary, danger, disabled, small, icon }: 
       style={({ pressed }) => [st.btn, { height: h, borderRadius: h / 2 }, primary && { backgroundColor: pressed ? C.red : C.surface }, !primary && { borderWidth: 1, borderColor: danger ? C.negLine : C.line2 }, small && { paddingHorizontal: 14 }, disabled && { opacity: 0.38 }, pressed && { transform: [{ scale: 0.97 }] }]}
     >
       {icon ? <Icon name={icon} size={small ? 15 : 17} color={color} weight={primary ? 'bold' : 'regular'} /> : null}
-      <T w="mono" style={{ color, fontSize: small ? 11.5 : 12.5, letterSpacing: 0.8, textTransform: 'uppercase' }}>
+      {/* Geist Mono capitals sit a little high in their line box: 0.07em down puts them in the middle */}
+      <T w="mono" style={{ color, fontSize: small ? 11.5 : 12.5, letterSpacing: 0.8, textTransform: 'uppercase', transform: [{ translateY: sc(small ? 0.8 : 0.9) }] }}>
         {title}
       </T>
     </Pressable>

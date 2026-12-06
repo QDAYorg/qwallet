@@ -7,7 +7,8 @@ import { installFakeNet, json, rpcRoute, type FakeNet } from '../../../packages/
 import { ABANDON, keysOf } from '../../../packages/core/tests/reliability/helpers/phrases'
 
 function chromeStub() {
-  const local = new Map<string, unknown>()
+  // these tests run on test networks; a new install opens on mainnet
+  const local = new Map<string, unknown>([['settings', { mainnet: false, mainnetEnabled: false, evmChainId: 11155111 }]])
   const session = new Map<string, unknown>()
   const area = (m: Map<string, unknown>) => ({
     get: async (keys?: string | string[] | null) => {
@@ -53,7 +54,7 @@ beforeAll(async () => {
   const extra = Object.fromEntries(core.EXTRA_CHAINS.map((c) => [c, { main: core.extraAddress(me.extra, c, false), test: core.extraAddress(me.extra, c, true) }]))
   x.local.set('accounts', [{ index: 0, name: 'Wallet 1', sol: me.sol.address, evm: me.evm.address, extra }])
   x.local.set('active', 0)
-  x.local.set('settings', { hiddenChains: core.EVM_CHAINS.filter((c) => c.testnet && c.id !== 11155111).map((c) => c.id) })
+  x.local.set('settings', { mainnet: false, mainnetEnabled: false, evmChainId: 11155111, hiddenChains: core.EVM_CHAINS.filter((c) => c.testnet && c.id !== 11155111).map((c) => c.id) })
   x.local.set('sites', { 'https://evil-uniswap.app': { evm: true, at: 1 } })
   x.session.set('entropy', core.toB64(core.entropyFromWords(ABANDON.split(' '))))
   x.session.set('until', Date.now() + 3_600_000)

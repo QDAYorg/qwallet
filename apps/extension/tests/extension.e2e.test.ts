@@ -98,6 +98,9 @@ describe.skipIf(!CHROME)('extension in headless Chrome', () => {
     // the seed is not stored in clear anywhere the page can see
     const dump = await popup.evaluate(async () => JSON.stringify(await chrome.storage.local.get(null)))
     expect(dump).not.toContain(words.slice(0, 3).join(' '))
+    // a new install opens on mainnet; the rest of these tests run on test networks
+    expect(st.result.settings.mainnet).toBe(true)
+    await popup.evaluate(() => chrome.runtime.sendMessage({ type: 'settings', patch: { mainnet: false } }))
   })
 
   it('adds a second wallet on the same phrase, switches, renames and hides it', async () => {

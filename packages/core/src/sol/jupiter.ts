@@ -1,6 +1,7 @@
 // Jupiter Swap API v2 (mainnet only): /order returns a ready transaction, /execute lands it.
 // Keyless access works today at a low rate; an optional free key raises it.
 import { getJson } from '../rpc'
+import { formatUnits } from './tx'
 
 const API = 'https://api.jup.ag/swap/v2'
 export const WSOL = 'So11111111111111111111111111111111111111112'
@@ -15,6 +16,12 @@ export interface JupOrder {
   slippageBps?: number
   swapType?: string
   routePlan?: { swapInfo?: { label?: string } }[]
+  /** Jupiter's own fee on this swap, in basis points */
+  feeBps?: number
+  /** Solana network costs of the swap transaction, in lamports */
+  signatureFeeLamports?: number
+  prioritizationFeeLamports?: number
+  rentFeeLamports?: number
   errorMessage?: string
 }
 
@@ -29,12 +36,46 @@ export async function jupOrder(o: { inputMint: string; outputMint: string; amoun
 }
 
 /** Price quote for the swap form: /order without a taker returns the route and amounts, no transaction. */
-export async function jupQuote(o: { inputMint: string; outputMint: string; amount: bigint; apiKey?: string }): Promise<{ outAmount: bigint; priceImpactPct: number }> {
+export async function jupQuote(o: { inputMint: string; outputMint: string; amount: bigint; apiKey?: string }): Promise<JupQuote> {
   const q = new URLSearchParams({ inputMint: o.inputMint, outputMint: o.outputMint, amount: o.amount.toString() })
   const r = await getJson<JupOrder>(`${API}/order?${q}`, { headers: headers(o.apiKey), retries: 1 })
   if (!r.outAmount || r.outAmount === '0') throw new Error(r.errorMessage || 'Jupiter found no route for this swap')
-  return { outAmount: BigInt(r.outAmount), priceImpactPct: Number(r.priceImpactPct || 0) }
+  const lamports = [r.signatureFeeLamports, r.prioritizationFeeLamports, r.rentFeeLamports].reduce<number>((a, x) => a + (Number(x) || 0), 0)
+  return {
+    outAmount: BigInt(r.outAmount),
+    priceImpactPct: Number(r.priceImpactPct || 0),
+    minOut: r.otherAmountThreshold ? BigInt(r.otherAmountThreshold) : undefined,
+    slippageBps: r.slippageBps,
+    route: [...new Set((r.routePlan || []).map((x) => x.swapInfo?.label).filter((x): x is string => !!x))],
+    feeBps: r.feeBps,
+    networkLamports: lamports || undefined
+  }
 }
+export interface JupQuote {
+  outAmount: bigint
+  priceImpactPct: number
+  /** the least the swap pays out at the quoted slippage */
+  minOut?: bigint
+  slippageBps?: number
+  /** the venues Jupiter routes through, in order */
+  route: string[]
+  feeBps?: number
+  networkLamports?: number
+}
+/** A Jupiter quote in display units, for the swap form's details. */
+export function jupQuoteView(q: JupQuote, outDecimals: number) {
+  return {
+    out: formatUnits(q.outAmount, outDecimals),
+    impact: q.priceImpactPct,
+    // a quote without a taker comes with no slippage, and its minimum is the output itself: shown only when set
+    min: q.minOut !== undefined && q.slippageBps ? formatUnits(q.minOut, outDecimals) : undefined,
+    slippage: q.slippageBps ? q.slippageBps / 10000 : undefined,
+    route: q.route.length ? q.route.join(', ') : 'Jupiter',
+    feePct: q.feeBps !== undefined ? q.feeBps / 100 : undefined,
+    networkSol: q.networkLamports ? q.networkLamports / 1e9 : undefined
+  }
+}
+export type JupQuoteView = ReturnType<typeof jupQuoteView>
 
 export async function jupExecute(signedTransaction: string, requestId: string, apiKey?: string): Promise<{ status: string; signature?: string; error?: string }> {
   return getJson(`${API}/execute`, { method: 'POST', headers: { 'content-type': 'application/json', ...headers(apiKey) }, body: JSON.stringify({ signedTransaction, requestId }), retries: 0, timeoutMs: 60000 })

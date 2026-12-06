@@ -34,6 +34,7 @@ import {
   jupExecute,
   jupOrder,
   jupQuote,
+  jupQuoteView,
   jupMajors,
   jupTopTokens,
   jupTokens,
@@ -104,8 +105,6 @@ export interface Settings {
   uiScale: number
   /** hide coins worth less than $1 */
   hideSmall: boolean
-  /** "Winter theme": the user's own choice; unset = on from 1 December to 28 February */
-  winter?: boolean
   /** EVM chain the in-app browser's websites talk to */
   evmChainId?: number
   /** optional LI.FI API key: EVM swaps and bridges work without one, at a lower rate */
@@ -248,7 +247,7 @@ export interface Preview {
 
 const KEY = 'qwallet.seed'
 const STATE = 'qwallet.state'
-const DEFAULTS: Store = { settings: { mainnet: false, mainnetEnabled: false, limits: {}, customChains: [], hiddenChains: [], hiddenFamilies: [], appLock: 5, uiScale: 1, hideSmall: false }, book: [], journal: [] }
+const DEFAULTS: Store = { settings: { mainnet: true, mainnetEnabled: true, limits: {}, customChains: [], hiddenChains: [], hiddenFamilies: [], appLock: 5, uiScale: 1, hideSmall: false }, book: [], journal: [] }
 const WSOL = 'So11111111111111111111111111111111111111112'
 
 /* ---------------- storage ---------------- */
@@ -986,10 +985,10 @@ export async function prepareSwap(s: Store, from: Asset, outputMint: string, amo
 }
 
 /** Price for the swap form (no transaction yet). */
-export async function quoteSwap(s: Store, from: Asset, to: { id: string; decimals: number }, amount: string) {
+export async function quoteSwap(s: Store, from: Pick<Asset, 'id' | 'decimals'>, to: { id: string; decimals: number }, amount: string) {
   const mint = (x: string) => (x === 'SOL' ? WSOL : x)
   const q = await jupQuote({ inputMint: mint(from.id), outputMint: mint(to.id), amount: parseUnits(amount, from.decimals) })
-  return { out: formatUnits(q.outAmount, to.decimals), impact: q.priceImpactPct }
+  return jupQuoteView(q, to.decimals)
 }
 export const searchTokens = (query: string) => jupTokens(query)
 

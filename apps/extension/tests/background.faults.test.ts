@@ -24,7 +24,8 @@ function chromeStub() {
     remove: async (ks: string | string[]) => void [ks].flat().forEach((k) => m.delete(k)),
     setAccessLevel: async () => undefined
   })
-  const local = new Map<string, unknown>()
+  // these tests run on test networks; a new install opens on mainnet
+  const local = new Map<string, unknown>([['settings', { mainnet: false, mainnetEnabled: false, evmChainId: 11155111 }]])
   const session = new Map<string, unknown>()
   const windows: string[] = []
   let listener: (m: unknown, sender: unknown, reply: (r: any) => void) => void = () => undefined
@@ -123,7 +124,7 @@ beforeAll(async () => {
   const extra = Object.fromEntries(core.EXTRA_CHAINS.map((c) => [c, { main: core.extraAddress(me.extra, c, false), test: core.extraAddress(me.extra, c, true) }]))
   x.local.set('accounts', [{ index: 0, name: 'Wallet 1', sol: me.sol.address, evm: me.evm.address, extra }])
   x.local.set('active', 0)
-  x.local.set('settings', { hiddenChains: TESTNET_HIDDEN })
+  x.local.set('settings', { mainnet: false, mainnetEnabled: false, evmChainId: 11155111, hiddenChains: TESTNET_HIDDEN })
   x.local.set('sites', { 'https://evil.example': { solana: true, evm: true, at: 1 } })
   x.session.set('entropy', core.toB64(e))
   x.session.set('until', Date.now() + 3_600_000)

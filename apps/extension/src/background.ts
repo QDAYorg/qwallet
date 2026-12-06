@@ -33,6 +33,7 @@ import {
   jupExecute,
   jupOrder,
   jupQuote,
+  jupQuoteView,
   jupTokens,
   jupTopTokens,
   jupMajors,
@@ -1480,7 +1481,7 @@ async function fromPage(m: Msg): Promise<unknown> {
       if (!s.mainnet) throw new Error('Swaps work only on mainnet')
       const mint = (x: string) => (x === 'SOL' ? WSOL : x)
       const q = await jupQuote({ inputMint: mint(m.inputMint), outputMint: mint(m.outputMint), amount: parseUnits(String(m.amount), m.decimals), apiKey: s.jupKey })
-      return { out: formatUnits(q.outAmount, m.outDecimals), impact: q.priceImpactPct }
+      return jupQuoteView(q, m.outDecimals)
     }
     case 'book:add': {
       const book = await get<BookEntry[]>('book', [])
