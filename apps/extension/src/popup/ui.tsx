@@ -2,6 +2,7 @@
 // Logos of networks and main tokens are bundled; other Solana tokens use the icon from Jupiter's list.
 import {
   ArrowDownLeft,
+  Atom,
   ArrowLeftRight,
   ArrowUpDown,
   ArrowUpRight,
@@ -46,6 +47,7 @@ import { iconUrl, rawIconUrl } from '@qwallet/core/prices'
 type IconWeight = 'regular' | 'bold' | 'fill'
 const mk = (C: LucideIcon) => (size = 20, weight: IconWeight = 'regular') => <C size={size} strokeWidth={weight === 'regular' ? 1.75 : 2.4} absoluteStrokeWidth={false} aria-hidden="true" />
 export const I = {
+  atom: mk(Atom),
   send: mk(ArrowUpRight),
   receive: mk(ArrowDownLeft),
   swap: mk(ArrowLeftRight),

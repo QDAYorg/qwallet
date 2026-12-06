@@ -47,7 +47,8 @@ import {
   TriangleAlert,
   X,
   ZoomIn,
-  type LucideIcon
+  type LucideIcon,
+  Atom,
 } from 'lucide-react-native'
 
 export const C = {
@@ -131,9 +132,10 @@ const ICONS: Record<string, LucideIcon> = {
   card: CreditCard,
   chart: ChartLine,
   search: Search,
-  expand: Maximize
+  expand: Maximize,
+  atom: Atom
 }
-export type IconName = 'send' | 'receive' | 'swap' | 'home' | 'layers' | 'clock' | 'gear' | 'copy' | 'check' | 'back' | 'next' | 'external' | 'x' | 'shield' | 'alert' | 'globe' | 'book' | 'key' | 'finger' | 'trash' | 'flip' | 'down' | 'dots' | 'eye' | 'eyeOff' | 'pencil' | 'plus' | 'star' | 'download' | 'plug' | 'refresh' | 'info' | 'lock' | 'zoom' | 'network' | 'images' | 'words' | 'card' | 'chart' | 'search' | 'expand'
+export type IconName = 'send' | 'receive' | 'swap' | 'home' | 'layers' | 'clock' | 'gear' | 'copy' | 'check' | 'back' | 'next' | 'external' | 'x' | 'shield' | 'alert' | 'globe' | 'book' | 'key' | 'finger' | 'trash' | 'flip' | 'down' | 'dots' | 'eye' | 'eyeOff' | 'pencil' | 'plus' | 'star' | 'download' | 'plug' | 'refresh' | 'info' | 'lock' | 'zoom' | 'network' | 'images' | 'words' | 'card' | 'chart' | 'search' | 'expand' | 'atom'
 export function Icon({ name, size = 20, color = C.text2, weight = 'regular' }: { name: IconName; size?: number; color?: string; weight?: 'regular' | 'bold' | 'fill' }) {
   const I = ICONS[name]
   return <I size={sc(size)} color={color} strokeWidth={weight === 'regular' ? 1.75 : 2.4} />

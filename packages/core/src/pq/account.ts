@@ -17,7 +17,10 @@ export interface QuantumDeployment {
  * Where the factory lives, per chain. Filled in after `contracts/script/Deploy.s.sol` runs on that chain;
  * a chain without an entry has no quantum accounts.
  */
-export const QUANTUM_DEPLOYMENTS: Record<number, QuantumDeployment> = {}
+export const QUANTUM_DEPLOYMENTS: Record<number, QuantumDeployment> = {
+  // Robinhood Chain Testnet, deployed 2026-12-06 (contracts/broadcast/Deploy.s.sol/46630/run-latest.json)
+  46630: { factory: '0xC15BF1a92FC562420858942108c460b4551CFFa5', implementation: '0xD42314f60cd68B4A550AedE0B6b9354743A6C4BD' },
+}
 
 export const implementationOf = (factory: `0x${string}`) => getContractAddress({ from: factory, nonce: 1n })
 

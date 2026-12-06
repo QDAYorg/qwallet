@@ -110,9 +110,10 @@ import type { ShownPortfolio } from '@qwallet/core/positions/shown'
 import { installCrashReports } from './crash'
 installCrashReports('worker') // sends nothing unless Settings → «Send error reports» is on
 import { evmAssetExtras, guardSite, holdingsFor, securityHandlers, sendByName, solSpam, type BgCtx } from './security'
-import { isSeedIndex, nextSeedIndex } from '@qwallet/core'
+import { isSeedIndex, nextSeedIndex, pq } from '@qwallet/core'
 import { accountMessage, externalKeys, forgetImported, guardSign, guardSite as guardWalletSite, resealVault, siteAccounts, unlockKeyring, type WalletRow } from './accounts-bg'
 import { stakeRouter } from './stake-bg'
+import { quantumRouter } from './quantum-bg'
 import { netStakeRouter } from './stakenet-bg'
 import { DEFAULT_SETTINGS, NET_LABEL, type Asset, type ChainKind, type CustomChain, type JournalAsset, type BookEntry, type Change, type JournalEntry, type Level, type Preview, type Settings, type WalletState } from './shared'
 import { evmSwapMessage, kickBridges, type SwapHost } from './evmswap'
@@ -1299,6 +1300,14 @@ type Msg = { type: string; [k: string]: any }
 const isPage = (s: chrome.runtime.MessageSender) => s.id === chrome.runtime.id && !!s.url && s.url.startsWith(chrome.runtime.getURL(''))
 const isSite = (s: chrome.runtime.MessageSender) => s.id === chrome.runtime.id && !!s.tab && !!s.url && /^https?:/.test(s.url)
 
+const quantum = quantumRouter({
+  needKeys,
+  quantumKeys: async () => {
+    const k = await needKeys()
+    if (!isSeedIndex(k.account) || !seed) throw new Error('The quantum account is for wallets made from the recovery phrase')
+    return pq.deriveQuantumKeysFromSeed(seed, k.account)
+  }
+})
 const stake = stakeRouter({ needKeys, settings, solRpc, solChanges, markRpc, pending, journalAdd, journalUpdate, solExplorer })
 const netStake = netStakeRouter({ needKeys, settings, markRpc, addPending: (preview, run) => void pending.set(preview.id, { preview, run }), journalAdd, journalUpdate, evmPassword, overLimit, watchExtra: () => void refreshExtraJournal() })
 async function fromPage(m: Msg): Promise<unknown> {
@@ -1527,6 +1536,7 @@ async function fromPage(m: Msg): Promise<unknown> {
     if (r) return { ...r, state: await state() }
   }
   if (m.type.startsWith('stake:')) return stake(m)
+  if (m.type.startsWith('quantum:')) return quantum(m)
   if (m.type.startsWith('stakenet:')) {
     const r = await netStake(m)
     if (r !== undefined) return r

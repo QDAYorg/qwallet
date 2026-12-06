@@ -17,7 +17,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage'
 import * as Clipboard from 'expo-clipboard'
 import { useEffect, useMemo, useRef, useState, type ComponentRef, type ReactNode } from 'react'
 import { ActivityIndicator, Linking, Modal, Pressable, ScrollView, StyleSheet, TextInput, useWindowDimensions, View } from 'react-native'
-import Svg, { Defs, LinearGradient, RadialGradient, Rect, Stop } from 'react-native-svg'
+import Svg, { Defs, LinearGradient, Path, RadialGradient, Rect, Stop } from 'react-native-svg'
 import {
   accepts,
   cardNet,
@@ -58,7 +58,7 @@ import { kickBridges, prepareEvm, quoteEvm, sent, waitApproval, type QuoteView }
 import { BridgeNote } from './evmswap'
 import { openInApp } from './links'
 import { Dim, errText, Muted, Page, Row, short } from './parts'
-import { Btn, C, F, Groups, Icon, Input, logo, Metal, Note, PAD, st, T, TokenIcon, Dropdown } from './ui'
+import { Btn, C, F, Groups, Icon, Input, logo, Note, PAD, st, T, TokenIcon, Dropdown } from './ui'
 import { activeRow, cardsOf, cardWallet, checkCardAddress, checkCardDeposit, dropPending, load, prepareSend, removeCard, saveCard, type Asset, type Preview, type Store } from './wallet'
 
 export type CardSheet = { kind: 'cardEdit'; provider?: ProviderId; id?: string; del?: boolean } | { kind: 'cardTop'; id: string }
@@ -81,6 +81,17 @@ const closing = (p: ReturnType<typeof providerOf>, now = Date.now()) =>
   p.closes ? (now < p.closes ? `${p.name} is closing its card on December 20, 2026. The money in your Safe stays yours, but there is no point topping up the card after that. Euro accounts are moving to Rebind.` : `The ${p.name} card closed on December 20, 2026. The money in your Safe is yours: withdraw it at app.gnosispay.com/withdraw.`) : null
 
 /* ---------------- the card itself ---------------- */
+/** The card face stays graphite in the light theme, so its text is light, not the app's ink. */
+const ON_CARD = { text: '#f4f4f5', text2: 'rgba(244,244,245,0.62)' }
+/** A plain metal chip with its contact lines, light enough to read on graphite. */
+function Chip() {
+  return (
+    <Svg width={44} height={33} viewBox="0 0 44 33">
+      <Rect x="0.5" y="0.5" width="43" height="32" rx="6.5" ry="6.5" fill="#d9d4c3" stroke="#a9a28c" strokeWidth={1} />
+      <Path d="M0.5 11.5H15M0.5 21.5H15M29 11.5H43.5M29 21.5H43.5M15 0.5V32.5M29 0.5V32.5M15 16.5H29" stroke="#a9a28c" strokeWidth={1} fill="none" />
+    </Svg>
+  )
+}
 /** The card as a card: graphite with a fine sheen, a faint tint of the provider's colour, a metal chip, its mark, the name and •••• last 4. */
 function CardFace({ c, menu }: { c: Card; menu?: () => void }) {
   const accent = ACCENT[c.provider]
@@ -118,24 +129,22 @@ function CardFace({ c, menu }: { c: Card; menu?: () => void }) {
         <ProviderMark c={c} size={22} />
         {menu ? (
           <Pressable hitSlop={12} onPress={menu} accessibilityLabel="Card menu" style={({ pressed }) => [{ width: 34, height: 34, borderRadius: 17, alignItems: 'center', justifyContent: 'center', backgroundColor: 'rgba(255,255,255,0.06)' }, pressed && { opacity: 0.6 }]}>
-            <Icon name="dots" size={20} color={C.text2} weight="bold" />
+            <Icon name="dots" size={20} color={ON_CARD.text2} weight="bold" />
           </Pressable>
         ) : (
-          <Icon name="card" size={22} color={C.text3} />
+          <Icon name="card" size={22} color={ON_CARD.text2} />
         )}
       </View>
-      <View style={{ width: 44, height: 33, borderRadius: 7, overflow: 'hidden' }}>
-        <Metal r={7} w={44} h={33} />
-      </View>
+      <Chip />
       <View style={{ flexDirection: 'row', alignItems: 'flex-end', justifyContent: 'space-between', gap: 12 }}>
         <View style={{ flexShrink: 1 }}>
-          <T w="s" numberOfLines={1} style={{ fontSize: 17 }}>
+          <T w="s" numberOfLines={1} style={{ fontSize: 17, color: ON_CARD.text }}>
             {c.name}
           </T>
-          <T style={{ color: C.text2, fontSize: 12.5 }}>{sub}</T>
+          <T style={{ color: ON_CARD.text2, fontSize: 12.5 }}>{sub}</T>
         </View>
         {c.last4 ? (
-          <T w="m" style={{ fontSize: 17, letterSpacing: 2, color: C.text }}>
+          <T w="m" style={{ fontSize: 17, letterSpacing: 2, color: ON_CARD.text }}>
             •••• {c.last4}
           </T>
         ) : null}
@@ -159,7 +168,7 @@ function ProviderMark({ c, size }: { c: Pick<Card, 'provider' | 'providerName'>;
       </T>
     )
   return (
-    <T w="s" numberOfLines={1} style={{ fontSize: size * 0.8, color: C.text }}>
+    <T w="s" numberOfLines={1} style={{ fontSize: size * 0.8, color: ON_CARD.text }}>
       {c.providerName?.trim() || 'Card'}
     </T>
   )

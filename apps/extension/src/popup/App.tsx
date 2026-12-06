@@ -2,6 +2,7 @@
 import { Fragment, lazy, Suspense, useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { ADDRESS_KINDS, bg, short, type AddressKey, type Asset, type ChainKind, type BookEntry, type Preview, type WalletState } from '../shared'
 const DeFi = lazy(() => import('./DeFi').then((m) => ({ default: m.DeFi })))
+const QuantumTab = lazy(() => import('./Quantum').then((m) => ({ default: m.QuantumTab })))
 const Staking = lazy(() => import('./Staking').then((m) => ({ default: m.Staking })))
 const StakeEntry = lazy(() => import('./Staking').then((m) => ({ default: m.StakeEntry })))
 const StakeNetScreen = lazy(() => import('./StakeNet').then((m) => ({ default: m.StakeNetScreen })))
@@ -128,7 +129,7 @@ function Welcome({ onDone }: { onDone: (s: WalletState) => void }) {
         </div>
         <button className="btn primary" onClick={() => setMode('create')}>Create wallet</button>
         <button className="btn" onClick={() => setMode('import')}>Import recovery phrase</button>
-        <div className="dim center">You start on testnets. Turn on real money in settings.</div>
+        <div className="dim center">Opens on mainnet. Test networks are in settings.</div>
       </div>
     </div>
   )
@@ -293,7 +294,7 @@ function Unlock({ onDone, compact }: { onDone: (s: WalletState) => void; compact
 }
 
 /* ---------------- home ---------------- */
-type Tab = 'home' | 'defi' | 'activity' | 'settings'
+type Tab = 'home' | 'defi' | 'quantum' | 'activity' | 'settings'
 type Sheet = null | { kind: 'send'; asset?: Asset; lock?: boolean } | { kind: 'receive'; key?: AddressKey } | { kind: 'swap'; from?: string } | { kind: 'book' } | { kind: 'accounts' } | { kind: 'token'; asset: Asset } | { kind: 'stake'; net?: StakeNet } | { kind: 'nfts' }
 
 /** Where the NFT gallery keeps its last answer per wallet and mode (`:n` = how many visible, for the Home row). */
@@ -621,6 +622,11 @@ function Home({ s, reload }: { s: WalletState; reload: () => void }) {
             </Suspense>
           </div>
         )}
+        {tab === 'quantum' && (
+          <Suspense fallback={<div className="dim">Loading…</div>}>
+            <QuantumTab />
+          </Suspense>
+        )}
         {tab === 'activity' && <Activity s={s} />}
         {tab === 'settings' && <Settings s={s} reload={reload} root={settingsRoot} />}
       </div>
@@ -629,6 +635,7 @@ function Home({ s, reload }: { s: WalletState; reload: () => void }) {
           [
             ['home', 'Home', I.home],
             ['defi', 'DeFi', I.layers],
+            ['quantum', 'Quantum', I.atom],
             ['activity', 'History', I.clock],
             ['settings', 'Settings', I.gear]
           ] as const

@@ -532,7 +532,8 @@ body.panel .app {
 /* bottom navigation: icons, a metal dot under the current one */
 .nav {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-auto-flow: column;
+  grid-auto-columns: 1fr;
   border-top: 1px solid var(--line);
   padding: 2px 6px 4px;
 }

@@ -38,6 +38,7 @@ import { StakeEntry, Staking } from './src/staking'
 import { StakeHubEntry, StakeNetEntries, StakeNetScreen } from './src/stakenet'
 import { SavingsEntry, SavingsScreen } from './src/savings'
 import { PerpsEntry, PerpsScreen } from './src/perps'
+import { QuantumTab } from './src/quantum'
 import type { SavingsRequest } from '@qwallet/core/savings/catalog'
 import { stakeNetOfAsset, type StakeNet, type StakeRequest } from '@qwallet/core/stake/view'
 import { NftEntry, NftScreen } from './src/nfts'
@@ -207,7 +208,7 @@ function Onboarding({ onDone }: { onDone: () => void }) {
         {problem ? <Note level="block" text={problem} /> : null}
         <Btn primary title="Create wallet" disabled={!!problem} onPress={() => setMode('create')} />
         <Btn title="Restore with recovery phrase" disabled={!!problem} onPress={() => setMode('import')} />
-        <Dim style={{ textAlign: 'center', marginTop: 6 }}>Testnets come first. Turn on real money in settings.</Dim>
+        <Dim style={{ textAlign: 'center', marginTop: 6 }}>Opens on mainnet. Test networks are in settings.</Dim>
       </View>
     </View>
   )
@@ -294,10 +295,11 @@ function Import({ onDone, back }: { onDone: () => void; back: () => void }) {
 }
 
 /* ---------------- home ---------------- */
-type Tab = 'home' | 'defi' | 'card' | 'browser' | 'activity' | 'settings'
+type Tab = 'home' | 'defi' | 'quantum' | 'card' | 'browser' | 'activity' | 'settings'
 const TABS: [Tab, string, IconName][] = [
   ['home', 'Home', 'home'],
   ['defi', 'DeFi', 'layers'],
+  ['quantum', 'Quantum', 'atom'],
   ['card', 'Card', 'card'],
   ['browser', 'Browser', 'globe'],
   ['activity', 'History', 'clock']
@@ -564,7 +566,7 @@ function Home({ s, reload }: { s: Store; reload: () => void }) {
         <T w="mono" style={{ color: DEMO ? C.warn : mainnet ? C.text2 : C.text3, fontSize: 11, letterSpacing: 0.9, textTransform: 'uppercase' }}>
           {DEMO ? 'Demo' : mainnet ? 'Mainnet' : 'Testnets'}
         </T>
-        {/* Settings is not in the tab bar (five tabs fit a phone): the gear here, with the update dot */}
+        {/* Settings is not in the tab bar (six tabs fit a phone): the gear here, with the update dot */}
         <Pressable onPress={() => pressTab('settings')} hitSlop={10} style={{ width: 36, height: 36, marginRight: -8, alignItems: 'center', justifyContent: 'center' }}>
           <View>
             <Icon name="gear" size={22} color={tab === 'settings' ? C.text : C.text2} weight={tab === 'settings' ? 'fill' : 'regular'} />
@@ -654,6 +656,7 @@ function Home({ s, reload }: { s: Store; reload: () => void }) {
             }
           />
         )}
+        {tab === 'quantum' && <QuantumTab s={s} />}
         {tab === 'card' && <CardTab s={s} open={setSheet} reload={reload} />}
         {tab === 'activity' && <Activity s={s} pull={histKey} />}
         {tab === 'settings' && <Settings s={s} reload={reload} root={settingsRoot} />}

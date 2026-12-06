@@ -81,7 +81,7 @@ import {
 import { solMainnetRpc } from '@qwallet/core/sol/pool'
 import { onchainTokenMeta } from '@qwallet/core/sol/tokenmeta'
 import { evmAssetFields, holdingsFor, solSpam } from './tokens'
-import { isSeedIndex, nextSeedIndex, signRefusal, type PhraseRef, type WalletKind, type WatchNetwork } from '@qwallet/core'
+import { isSeedIndex, nextSeedIndex, pq, signRefusal, type PhraseRef, type WalletKind, type WatchNetwork } from '@qwallet/core'
 import { cacheOwner, type CacheOwner } from '@qwallet/core/viewcache'
 import { cardLabel, cardNet, cardProblem, cardTitle, cardToken, checkDeposit, providerOf, depositChanges, isCardRecipient, sameDeposit, usdOf, walletId, type Card, type CardDeposit, type CardRecipient, type CardRef, type CheckVerdict } from '@qwallet/core'
 import { deleteAgent, deleteImportedKey, deletePhrase, withExternalKeys, withPhraseKeys } from './keystore'
@@ -380,6 +380,31 @@ export async function withKeys<T>(prompt: string, fn: (k: Keys) => Promise<T>, a
   try {
     return await fn(k)
   } finally {
+    wipeKeys(k)
+  }
+}
+/**
+ * The quantum account's keys and the usual keys of the active phrase wallet, for one fingerprint. Both wiped after `fn`.
+ * Only wallets made from the main phrase have one: an imported key has no phrase to make the ML-DSA key from.
+ */
+export async function withQuantumKeys<T>(prompt: string, fn: (q: pq.QuantumKeys, k: Keys) => Promise<T>): Promise<T> {
+  const s0 = await peek()
+  const idx = s0.active ?? 0
+  const row = s0.accounts?.find((a) => a.index === idx)
+  if (row?.phrase || !isSeedIndex(idx)) throw new Error('The quantum account is for wallets made from the main recovery phrase')
+  const { entropy, seed } = await readSecret(prompt)
+  wipe(entropy)
+  let q: pq.QuantumKeys, k: Keys
+  try {
+    q = pq.deriveQuantumKeysFromSeed(seed, idx)
+    k = deriveKeysFromSeed(seed, idx)
+  } finally {
+    wipe(seed)
+  }
+  try {
+    return await fn(q, k)
+  } finally {
+    pq.wipeQuantumKeys(q)
     wipeKeys(k)
   }
 }
