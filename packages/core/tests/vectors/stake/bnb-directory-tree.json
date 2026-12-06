@@ -1,0 +1,603 @@
+{
+"recorded": "2026-11-14, GET https://api.github.com/repos/bnb-chain/bsc-validator-directory/git/trees/main?recursive=1 (fields other than path and type left out)",
+"sha": "49dd8bad45053b6403814672d5dff61dd18c0de8",
+"truncated": false,
+"tree": [
+{
+"path": "LICENSE",
+"type": "blob"
+},
+{
+"path": "README.md",
+"type": "blob"
+},
+{
+"path": "mainnet",
+"type": "tree"
+},
+{
+"path": "mainnet/validators",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0x0813D0D092b97C157A8e68A65ccdF41b956883ae",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0x0813D0D092b97C157A8e68A65ccdF41b956883ae/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x0C5c547215c6516603c3de9525abEf86f66D3A54",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0x0C5c547215c6516603c3de9525abEf86f66D3A54/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x0E3cf208F4141C41da86d52C5F2076b1aB310E8F",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0x0E3cf208F4141C41da86d52C5F2076b1aB310E8F/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x0E89f8F61690E3115c176db4dcE8Bb0333259987",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0x0E89f8F61690E3115c176db4dcE8Bb0333259987/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x11F3A9d13F6f11F29A7c96922C5471F356BD129F",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0x11F3A9d13F6f11F29A7c96922C5471F356BD129F/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x1AE5f5C3Cb452E042b0B7b9DC60596C9CD84BaF6",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0x1AE5f5C3Cb452E042b0B7b9DC60596C9CD84BaF6/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x2ADEdB37fC5AcF00B0f039026EF69DabdBEcE5D5",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0x2ADEdB37fC5AcF00B0f039026EF69DabdBEcE5D5/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x31738238B6A4FCb00bA4De9ee923986b6Df55ae6",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0x31738238B6A4FCb00bA4De9ee923986b6Df55ae6/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x343dA7Ff0446247ca47AA41e2A25c5Bbb230ED0A",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0x343dA7Ff0446247ca47AA41e2A25c5Bbb230ED0A/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x3bA645FB613eB9E8A44f84B230C037C9972615C3",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0x3bA645FB613eB9E8A44f84B230C037C9972615C3/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x4279baBE4293c0826810b6C59e40F9DA9e5fd45b",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0x4279baBE4293c0826810b6C59e40F9DA9e5fd45b/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x4279baBE4293c0826810b6C59e40F9DA9e5fd45b/profile.json",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x477cB5d87144b2a6d93f72e32f5E01a459260D68",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0x477cB5d87144b2a6d93f72e32f5E01a459260D68/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x487Ad3A6E2FFAa9f393ae839005aF2f4c00d9E63",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0x487Ad3A6E2FFAa9f393ae839005aF2f4c00d9E63/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x4DC1Bf52da103452097df48505A6D01020fFB22b",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0x4DC1Bf52da103452097df48505A6D01020fFB22b/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x5CE21461E6472914F5E4D5B296C72125f26ed462",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0x5CE21461E6472914F5E4D5B296C72125f26ed462/README.md",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x5CE21461E6472914F5E4D5B296C72125f26ed462/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x5CE21461E6472914F5E4D5B296C72125f26ed462/profile.json",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x5Ce119c093cFe978dcfd00e09E173FB97685069E",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0x5Ce119c093cFe978dcfd00e09E173FB97685069E/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x5F04549BC77d85B1DCCAbD8208Eb08F4bD4d1ae4",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0x5F04549BC77d85B1DCCAbD8208Eb08F4bD4d1ae4/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x5F04549BC77d85B1DCCAbD8208Eb08F4bD4d1ae4/profile.json",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x5b2Bc987af8Ca44479ACfa5E49c513cDEeB63F96",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0x5b2Bc987af8Ca44479ACfa5E49c513cDEeB63F96/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x5b2Bc987af8Ca44479ACfa5E49c513cDEeB63F96/profile.json",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x5c38FF8Ca2b16099C086bF36546e99b13D152C4c",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0x5c38FF8Ca2b16099C086bF36546e99b13D152C4c/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x5eBAf404d466a1cc2d02684B6A3bB1D43dCB7586",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0x5eBAf404d466a1cc2d02684B6A3bB1D43dCB7586/README.md",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x5eBAf404d466a1cc2d02684B6A3bB1D43dCB7586/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x5eBAf404d466a1cc2d02684B6A3bB1D43dCB7586/profile.json",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x655B5c56C351793b5Bc4672F9fCDD0871ab56933",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0x655B5c56C351793b5Bc4672F9fCDD0871ab56933/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x655B5c56C351793b5Bc4672F9fCDD0871ab56933/profile.json",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x773760b0708a5Cc369c346993a0c225D8e4043B1",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0x773760b0708a5Cc369c346993a0c225D8e4043B1/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x7766A5EE8294343bF6C8dcf3aA4B6D856606703A",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0x7766A5EE8294343bF6C8dcf3aA4B6D856606703A/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x7766A5EE8294343bF6C8dcf3aA4B6D856606703A/profile.json",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x78504de17d6Dba03387C7CaE5322B9C86bF3027f",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0x78504de17d6Dba03387C7CaE5322B9C86bF3027f/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x78504de17d6Dba03387C7CaE5322B9C86bF3027f/profile.json",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x7B67A5Bfc93E8ad3C4C4d3fdc6a4029dD110Fa99",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0x7B67A5Bfc93E8ad3C4C4d3fdc6a4029dD110Fa99/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x7d0F8A6D1C8fbF929Dcf4847A31E30d14923Fa31",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0x7d0F8A6D1C8fbF929Dcf4847A31E30d14923Fa31/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x8683DCb7A775dF4587eEfAD7c08ee647D1da32C1",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0x8683DCb7A775dF4587eEfAD7c08ee647D1da32C1/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x95E105468b3a9E158df258ee385CA873cB566bF2",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0x95E105468b3a9E158df258ee385CA873cB566bF2/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0x9941BCe2601fC93478DF9f5F6Cc83F4FFC1D71d8",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0x9941BCe2601fC93478DF9f5F6Cc83F4FFC1D71d8/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0xA0fB25F82592F3cE965804a2f21B65783d66cF18",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0xA0fB25F82592F3cE965804a2f21B65783d66cF18/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0xA3beF3479254a2ec123Bf4CBa34499f94D96Ee5b",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0xA3beF3479254a2ec123Bf4CBa34499f94D96Ee5b/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0xAE72B3Bf7df939578f076Abb9518Fb522801fAc5",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0xAE72B3Bf7df939578f076Abb9518Fb522801fAc5/README.md",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0xAE72B3Bf7df939578f076Abb9518Fb522801fAc5/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0xAE72B3Bf7df939578f076Abb9518Fb522801fAc5/profile.json",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0xB12e8137eF499a1d81552DB11664a9E617fd350A",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0xB12e8137eF499a1d81552DB11664a9E617fd350A/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0xB58ac55EB6B10e4f7918D77C92aA1cF5bB2DEd5e",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0xB58ac55EB6B10e4f7918D77C92aA1cF5bB2DEd5e/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0xB7Fce9e05c681Fb92e867D9893255DCE3e8790a2",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0xB7Fce9e05c681Fb92e867D9893255DCE3e8790a2/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0xBb772d6e37C3dDB0f08e05c10d05419dB54C9Fd8",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0xBb772d6e37C3dDB0f08e05c10d05419dB54C9Fd8/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0xC1DA8b99674137CC4971bF974cdC5157c8B86AaF",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0xC1DA8b99674137CC4971bF974cdC5157c8B86AaF/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0xCA9EbBE042f975700F13e5e0D7683918533170BE",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0xCA9EbBE042f975700F13e5e0D7683918533170BE/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0xE5572297718e1943A92BfEde2E67A060439e8EFd",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0xE5572297718e1943A92BfEde2E67A060439e8EFd/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0xF2B1d86DC7459887B1f7Ce8d840db1D87613Ce7f",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0xF2B1d86DC7459887B1f7Ce8d840db1D87613Ce7f/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0xF9D1637D1e45e454F5ed1F7729a9AB55EC121E2c",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0xF9D1637D1e45e454F5ed1F7729a9AB55EC121E2c/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0xFA5E69f880c0287f5543CFe9167Db7B83bD8Dd79",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0xFA5E69f880c0287f5543CFe9167Db7B83bD8Dd79/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0xa31A940ecFB4Cb9fE7884eB3C9a959Db79CbdC70",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0xa31A940ecFB4Cb9fE7884eB3C9a959Db79CbdC70/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0xaACc290a1A4c89F5D7bc29913122F5982916de48",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0xaACc290a1A4c89F5D7bc29913122F5982916de48/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0xd34403249B2d82AAdDB14e778422c966265e5Fb5",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0xd34403249B2d82AAdDB14e778422c966265e5Fb5/README.md",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0xd34403249B2d82AAdDB14e778422c966265e5Fb5/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0xd34403249B2d82AAdDB14e778422c966265e5Fb5/profile.json",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0xd6579B6F3c036038239c51C3D2AE623bE1F23beD",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0xd6579B6F3c036038239c51C3D2AE623bE1F23beD/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0xdFeAcaffE5EAF47E442ef2ddAeAea2f21a6d3f91",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0xdFeAcaffE5EAF47E442ef2ddAeAea2f21a6d3f91/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0xdcC46Bda9E79A11Ff9080F69CB1C0BCcc4737A34",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0xdcC46Bda9E79A11Ff9080F69CB1C0BCcc4737A34/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0xe0761D6679aE9691C98C3f07867740b08f43e510",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0xe0761D6679aE9691C98C3f07867740b08f43e510/README.md",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0xe0761D6679aE9691C98C3f07867740b08f43e510/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0xe0761D6679aE9691C98C3f07867740b08f43e510/profile.json",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0xe8cf6D03E42B66ae80E30eCE99374e8e0C4a90e2",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0xe8cf6D03E42B66ae80E30eCE99374e8e0C4a90e2/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0xe9E14034Dc9452c0ADb1Be7f6CAB16809036C4f7",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0xe9E14034Dc9452c0ADb1Be7f6CAB16809036C4f7/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0xeace91702B20bc6Ee62034eC7f5162D9a94bFbE4",
+"type": "tree"
+},
+{
+"path": "mainnet/validators/0xeace91702B20bc6Ee62034eC7f5162D9a94bFbE4/README.md",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0xeace91702B20bc6Ee62034eC7f5162D9a94bFbE4/logo.png",
+"type": "blob"
+},
+{
+"path": "mainnet/validators/0xeace91702B20bc6Ee62034eC7f5162D9a94bFbE4/profile.json",
+"type": "blob"
+},
+{
+"path": "template",
+"type": "tree"
+},
+{
+"path": "template/README.md",
+"type": "blob"
+},
+{
+"path": "template/logo.png",
+"type": "blob"
+},
+{
+"path": "template/profile.json",
+"type": "blob"
+},
+{
+"path": "testnet",
+"type": "tree"
+},
+{
+"path": "testnet/validators",
+"type": "tree"
+},
+{
+"path": "testnet/validators/0x2716756EAF7F1B4f4DbB282A80efdbf96e90A644",
+"type": "tree"
+},
+{
+"path": "testnet/validators/0x2716756EAF7F1B4f4DbB282A80efdbf96e90A644/logo.png",
+"type": "blob"
+},
+{
+"path": "testnet/validators/0x341e228f22D4ec16297DD05A9d6347C74c125F66",
+"type": "tree"
+},
+{
+"path": "testnet/validators/0x341e228f22D4ec16297DD05A9d6347C74c125F66/logo.png",
+"type": "blob"
+},
+{
+"path": "testnet/validators/0x48a5394e098BC84958BbDD0a1A5cf651a638e7be",
+"type": "tree"
+},
+{
+"path": "testnet/validators/0x48a5394e098BC84958BbDD0a1A5cf651a638e7be/logo.png",
+"type": "blob"
+},
+{
+"path": "testnet/validators/0x696606f04f7597F444265657C8c13039Fd759b14",
+"type": "tree"
+},
+{
+"path": "testnet/validators/0x696606f04f7597F444265657C8c13039Fd759b14/logo.png",
+"type": "blob"
+},
+{
+"path": "testnet/validators/0x70Cd30d9216AF7A5654D245e9F5c649b811aB2eB",
+"type": "tree"
+},
+{
+"path": "testnet/validators/0x70Cd30d9216AF7A5654D245e9F5c649b811aB2eB/logo.png",
+"type": "blob"
+},
+{
+"path": "testnet/validators/0xAf581B49EA5B09d69D86A8eD801EF0cEdA33Ae34",
+"type": "tree"
+},
+{
+"path": "testnet/validators/0xAf581B49EA5B09d69D86A8eD801EF0cEdA33Ae34/logo.png",
+"type": "blob"
+},
+{
+"path": "testnet/validators/0xEEa92f3bc1FB55571F3e0f0016c64bCb22d6a6A7",
+"type": "tree"
+},
+{
+"path": "testnet/validators/0xEEa92f3bc1FB55571F3e0f0016c64bCb22d6a6A7/logo.png",
+"type": "blob"
+},
+{
+"path": "testnet/validators/0xEEa92f3bc1FB55571F3e0f0016c64bCb22d6a6A7/profile.json",
+"type": "blob"
+},
+{
+"path": "testnet/validators/0xeBBd38163AEB7aaA0d701ff1f0638557eAf99Ac4",
+"type": "tree"
+},
+{
+"path": "testnet/validators/0xeBBd38163AEB7aaA0d701ff1f0638557eAf99Ac4/profile.json",
+"type": "blob"
+}
+]
+}

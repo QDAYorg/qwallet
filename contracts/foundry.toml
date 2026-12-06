@@ -1,0 +1,19 @@
+[profile.default]
+src = "src"
+out = "out"
+script = "script"
+libs = ["lib"]
+solc_version = "0.8.30"
+# Robinhood Chain (mainnet 4663 and testnet 46630) runs the Osaka opcodes; checked with eth_call
+# state overrides (MCOPY, PUSH0, CLZ). The verifier is tuned for via-IR at 10000 runs.
+evm_version = "osaka"
+optimizer = true
+optimizer_runs = 10000
+via_ir = true
+# Tests sign user operations with @noble/post-quantum through `node script/pq-sign.mjs`.
+ffi = true
+fs_permissions = [{ access = "read", path = "./helpers" }, { access = "read", path = "./test/fixtures" }]
+
+[rpc_endpoints]
+robinhood = "https://rpc.mainnet.chain.robinhood.com"
+robinhood_testnet = "https://rpc.testnet.chain.robinhood.com"

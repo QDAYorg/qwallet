@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2023", "DOM", "DOM.Iterable", "WebWorker"],
+    "jsx": "react-jsx",
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "types": ["chrome", "node"],
+    "baseUrl": ".",
+    "paths": { "@qwallet/core": ["packages/core/src/index.ts"], "@qwallet/core/*": ["packages/core/src/*"] }
+  },
+  "include": ["packages/*/src", "packages/*/tests", "apps/extension/src", "apps/extension/tests", "*.mts"]
+}

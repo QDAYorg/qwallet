@@ -1,0 +1,145 @@
+/* Imported and watched wallets, staking. Same tokens as styles.css: white paper, hairlines. */
+
+/* a page laid over the current one (adding a wallet, showing a key) */
+.app.over {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  height: auto;
+  background: var(--bg);
+}
+
+/* "Imported", "Watch-only" next to a wallet's name */
+.kbadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  margin-left: 6px;
+  padding: 0 6px;
+  height: 17px;
+  border-radius: 999px;
+  border: 1px solid var(--line-2);
+  color: var(--text-2);
+  font-size: 10.5px;
+  font-weight: 650;
+  vertical-align: 1px;
+}
+.kbadge svg {
+  flex: none;
+}
+
+/* the active wallet is a watched one: a quiet line under the actions */
+.roline {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-2);
+  font-size: 12.5px;
+}
+.roline svg {
+  flex: none;
+  color: var(--text-3);
+}
+
+/* a secret on screen: monospace, wraps anywhere */
+.secret {
+  margin: 0;
+  padding: 12px 14px;
+  border-radius: 14px;
+  border: 1px solid var(--well-line);
+  background: var(--well);
+  font: 500 12.5px/1.55 var(--mono);
+  white-space: pre-wrap;
+  word-break: break-all;
+  user-select: all;
+}
+
+/* staking */
+/* the DeFi tab's "Staking" lines: SOL and the other networks read as one list */
+.stakehub {
+  display: flex;
+  flex-direction: column;
+}
+.stakehub > .group + .group {
+  margin-top: 0;
+}
+.stakehub > .group + .group > .opt:first-child {
+  border-top: 1px solid var(--line);
+}
+.stakesum {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  padding-top: 4px;
+}
+.stakesum .big {
+  font-size: 30px;
+  letter-spacing: -0.8px;
+}
+.vlogo {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--raise-2);
+  color: var(--text-2);
+  font-weight: 650;
+  font-size: 13px;
+  overflow: hidden;
+}
+.vlogo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.state {
+  font-size: 12px;
+  font-weight: 600;
+}
+.state.active {
+  color: var(--pos);
+}
+.state.activating,
+.state.deactivating {
+  color: var(--warn);
+}
+.state.inactive {
+  color: var(--text-3);
+}
+.stakeacts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 0 0 12px 47px;
+}
+.vpick {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 12px 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: none;
+  text-align: left;
+  cursor: pointer;
+}
+.vpick:hover .name {
+  color: var(--red);
+}
+.vpick .name {
+  font-weight: 600;
+  font-size: 14.5px;
+}
+.vpick .meta {
+  color: var(--text-3);
+  font-size: 12.5px;
+  white-space: normal;
+}
+/* a wallet's menu has room for a third button ("Show key") */
+.accmenu {
+  flex-wrap: wrap;
+}

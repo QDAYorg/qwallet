@@ -1,0 +1,26 @@
+{
+ "items": [
+  {
+   "chainId": "1",
+   "tokenAddress": "0x326490A8f5dCaEAa4a2Ad9ea902990c5b0834D9B",
+   "tokenId": "1154176857723061535322065504370124660086513746726",
+   "balance": "10000000000000000000000"
+  },
+  {
+   "chainId": "1",
+   "tokenAddress": "0x1E547d337A7d379b23f0838ecbf1d8e33DdBC424",
+   "tokenId": "0",
+   "balance": "1000000000000000000"
+  },
+  {
+   "chainId": "1",
+   "tokenAddress": "0xB66a603f4cFe17e3D27B87a8BfCaD319856518B8",
+   "tokenId": "104421038253777644823735558178241733953848963198527316429260120881356737609729",
+   "balance": "1000000000"
+  }
+ ],
+ "link": {
+  "next": "/v2/network/mainnet/evm/1/address/0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045/erc1155-holdings?limit=50&next=vhXOdSTldDJsu7NYDJFAH4kHjUIA9H9Mlnkrcq3vdggB3kKwDm7RUO7icppLMeySCG65DfCuLVIgZCaqSIWIssLHbfS7DwNGP2k6VDksfM6uHCmps7NuXCsOepKCXJVbzGp_JK1uAhE8_sskMBg09FEpogFXMlu9ENEmumRajfyGe_vaq1Ab_HyGaT5a5QHsWkpfSvtY8a-RtPAzsEqU2iSjbWAxLX1Vw4vTh8959EphrTxipy6NJDk42CVdQDddmUwwEr_WXPRouw",
+  "nextToken": "vhXOdSTldDJsu7NYDJFAH4kHjUIA9H9Mlnkrcq3vdggB3kKwDm7RUO7icppLMeySCG65DfCuLVIgZCaqSIWIssLHbfS7DwNGP2k6VDksfM6uHCmps7NuXCsOepKCXJVbzGp_JK1uAhE8_sskMBg09FEpogFXMlu9ENEmumRajfyGe_vaq1Ab_HyGaT5a5QHsWkpfSvtY8a-RtPAzsEqU2iSjbWAxLX1Vw4vTh8959EphrTxipy6NJDk42CVdQDddmUwwEr_WXPRouw"
+ }
+}

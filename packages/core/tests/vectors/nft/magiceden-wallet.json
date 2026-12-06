@@ -1,0 +1,248 @@
+[
+ {
+  "mintAddress": "E2Ut9B1A9Po7N1mJxr73FHUvrfDobRnU43JEGYWH5f1P",
+  "owner": "86xCnPeV69n6t3DnyGvkKobf9FdN2H9oiVDdaMpo2MMY",
+  "supply": 1,
+  "collection": "meerkat_millionaires_country_club",
+  "collectionName": "Meerkat Millionaires Country Club",
+  "name": "Meerkat #6668",
+  "updateAuthority": "MMCCBJfASf8mDzmFSgFFjZ1Gag1UPP3bLU6jNP35sgy",
+  "primarySaleHappened": true,
+  "sellerFeeBasisPoints": 1000,
+  "image": "https://www.arweave.net/jklMPnZaWCJvXvZe2OPC1pDPOTdvGmiw-VGkvr-C7GA?ext=png",
+  "externalUrl": "https://mmccsolana.com",
+  "attributes": [
+   {
+    "trait_type": "Background",
+    "value": "Gold"
+   },
+   {
+    "trait_type": "Fur",
+    "value": "Black"
+   },
+   {
+    "trait_type": "Earrings",
+    "value": "Ruby"
+   },
+   {
+    "trait_type": "Eyes",
+    "value": "Closed eyes"
+   },
+   {
+    "trait_type": "Glasses",
+    "value": "Burberry Glasses"
+   },
+   {
+    "trait_type": "Hat",
+    "value": "Coffee Hat"
+   },
+   {
+    "trait_type": "Mouth",
+    "value": "Sideways Smile Mouth"
+   },
+   {
+    "trait_type": "Clothing",
+    "value": "Plain White Tee"
+   }
+  ],
+  "properties": {
+   "files": [
+    {
+     "uri": "https://www.arweave.net/jklMPnZaWCJvXvZe2OPC1pDPOTdvGmiw-VGkvr-C7GA?ext=png",
+     "type": "image/png"
+    }
+   ],
+   "category": "image",
+   "creators": [
+    {
+     "share": 100,
+     "address": "BRRRExTpokH9F3asR4Jp2Wg3GvHUE8HxUYMZZwuYvyEo"
+    }
+   ]
+  },
+  "listStatus": "unlisted"
+ },
+ {
+  "mintAddress": "DLb8saEpsU8ERSXucbkDK15XqE4thL5D9Xx1PtJjDexR",
+  "owner": "86xCnPeV69n6t3DnyGvkKobf9FdN2H9oiVDdaMpo2MMY",
+  "supply": 1,
+  "collection": "y00ts",
+  "collectionName": "y00ts ",
+  "name": "y00t #4064",
+  "updateAuthority": "yootn8Kf22CQczC732psp7qEqxwPGSDQCFZHkzoXp25",
+  "primarySaleHappened": true,
+  "sellerFeeBasisPoints": 333,
+  "image": "https://metadata.y00ts.com/y/4063.png",
+  "animationUrl": "https://animation-url.y00ts.com?tokenId=4063",
+  "externalUrl": "https://y00ts.com",
+  "attributes": [
+   {
+    "trait_type": "Background",
+    "value": "Buttercream"
+   },
+   {
+    "trait_type": "Fur",
+    "value": "Pink Marshmallow"
+   },
+   {
+    "trait_type": "Face",
+    "value": "Blasé"
+   },
+   {
+    "trait_type": "Clothes",
+    "value": "Black Tracksuit"
+   },
+   {
+    "trait_type": "Head",
+    "value": "Cool Beanie"
+   },
+   {
+    "trait_type": "Eyewear",
+    "value": "24k Gold Blocks"
+   },
+   {
+    "trait_type": "1/1",
+    "value": "None"
+   }
+  ],
+  "properties": {
+   "files": [
+    {
+     "uri": "https://metadata.y00ts.com/y/4063.png",
+     "type": "image/png"
+    }
+   ],
+   "category": "",
+   "creators": null
+  },
+  "listStatus": "unlisted"
+ },
+ {
+  "mintAddress": "7Qd84DZddphtoWvv7i2cG2rsV9CJdwBUmWPqoYS8Qdhd",
+  "owner": "86xCnPeV69n6t3DnyGvkKobf9FdN2H9oiVDdaMpo2MMY",
+  "supply": 1,
+  "name": "Cogent Cog #1926",
+  "updateAuthority": "Cog6gsN1ywEEgt9GsexK5zfYw1XebtMDyj3PHuTnzNFT",
+  "primarySaleHappened": true,
+  "sellerFeeBasisPoints": 50,
+  "image": "https://cogent-cogs.s3.us-west-2.amazonaws.com/cog1926.jpg",
+  "attributes": [
+   {
+    "trait_type": "Inspiration",
+    "value": "Kong"
+   },
+   {
+    "trait_type": "Base Cog #",
+    "value": "1926"
+   },
+   {
+    "trait_type": "Creator",
+    "value": "moebot"
+   }
+  ],
+  "properties": {
+   "creators": [
+    {
+     "share": 100,
+     "address": "v8ZjG7xn81yc8x5TQBKfzoQ8NrAMqWTe1CJ1RPmLxet"
+    },
+    {
+     "share": 0,
+     "address": "GxHamnPVxsBaWdbUSjR4C5izhMv2snriGyYtjCkAVzze"
+    },
+    {
+     "share": 0,
+     "address": "Cog6gsN1ywEEgt9GsexK5zfYw1XebtMDyj3PHuTnzNFT"
+    }
+   ]
+  },
+  "listStatus": "unlisted"
+ },
+ {
+  "mintAddress": "46Mai59HmqE3ab2SBvo3RNh4mCnjSdNwA4L6d63gN3YB",
+  "owner": "86xCnPeV69n6t3DnyGvkKobf9FdN2H9oiVDdaMpo2MMY",
+  "supply": 1,
+  "name": "FREE ROSS",
+  "updateAuthority": "ssGo9RKuEdhN31zcXkq33wRoMWqwHbNCYyzfUHsRA2o",
+  "primarySaleHappened": false,
+  "sellerFeeBasisPoints": 0,
+  "image": "https://ipfs.io/ipfs/bafybeidjui4qrxdtdgdklrvnapaiu2dflqg5bwpkss5j6o4ocl5mk6s4cm",
+  "attributes": [],
+  "listStatus": "unlisted"
+ },
+ {
+  "mintAddress": "Chce4vgPbV1reTmg8eigcxxY13321E2eDctnzh93ZbTg",
+  "owner": "86xCnPeV69n6t3DnyGvkKobf9FdN2H9oiVDdaMpo2MMY",
+  "supply": 1,
+  "collection": "sensei",
+  "collectionName": "Sensei",
+  "name": "Sensei #2300",
+  "updateAuthority": "GMoemLuVAksjvGph8dmujuqijWsodt7nJsvwoMph3uzj",
+  "primarySaleHappened": false,
+  "sellerFeeBasisPoints": 500,
+  "image": "https://sensei.launchifi.xyz/gif/2299.gif",
+  "attributes": [
+   {
+    "trait_type": "Background",
+    "value": "Purple"
+   },
+   {
+    "trait_type": "Skin",
+    "value": "Purple"
+   },
+   {
+    "trait_type": "Body",
+    "value": "Cabal Suit"
+   },
+   {
+    "trait_type": "Hat",
+    "value": "None"
+   }
+  ],
+  "properties": {
+   "files": [
+    {
+     "uri": "https://sensei.launchifi.xyz/gif/2299.gif",
+     "type": "image/gif"
+    },
+    {
+     "uri": "https://sensei.launchifi.xyz/png/2299.png",
+     "type": "image/png"
+    }
+   ],
+   "category": "image",
+   "creators": [
+    {
+     "share": 90,
+     "address": "9Y6Ng9rNLbq4bqCkVJXUjbFhQJEzZ3AvUxpqx3ffu4gY"
+    },
+    {
+     "share": 10,
+     "address": "5W2x2RWbCfCh2kmTeuAnDBUJbHTz2uKcjJcSBCJPB8dE"
+    }
+   ]
+  },
+  "isCompressed": false,
+  "listStatus": "unlisted"
+ },
+ {
+  "mintAddress": "6wQ1Cv746ESeEVptmxGQEM6rvbpT7EygAutp6NZXQW3j",
+  "owner": "86xCnPeV69n6t3DnyGvkKobf9FdN2H9oiVDdaMpo2MMY",
+  "supply": 1,
+  "name": "Redeemable Button",
+  "updateAuthority": "BqDj39dxA5eRZZtzpZYqxdYSJVyS216jYQf1afCuTo9q",
+  "primarySaleHappened": false,
+  "sellerFeeBasisPoints": 0,
+  "image": "https://updg8.storage.googleapis.com/cf6ae828-a6b1-4749-8893-807474078e43",
+  "animationUrl": "",
+  "externalUrl": "vGLD.us",
+  "attributes": [
+   {
+    "trait_type": "Prototype",
+    "value": "0"
+   }
+  ],
+  "isCompressed": false,
+  "listStatus": "unlisted"
+ }
+]

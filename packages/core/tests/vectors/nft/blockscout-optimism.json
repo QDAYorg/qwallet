@@ -1,0 +1,150 @@
+{
+ "items": [
+  {
+   "animation_media_type": null,
+   "animation_url": null,
+   "external_app_url": null,
+   "id": "700",
+   "image_media_type": null,
+   "image_url": "https://ipfs.io/ipfs/QmbTR1A6UpgcWWNWwQjyDGFTAL6FRx2NBJmuzGWXSmNqgQ",
+   "is_unique": null,
+   "media_type": "image/gif",
+   "media_url": "https://ipfs.io/ipfs/QmbTR1A6UpgcWWNWwQjyDGFTAL6FRx2NBJmuzGWXSmNqgQ",
+   "metadata": {
+    "attributes": [
+     {
+      "trait_type": "Series",
+      "value": "Genesis"
+     },
+     {
+      "trait_type": "Rarity",
+      "value": "Rare"
+     },
+     {
+      "trait_type": "Edition",
+      "value": "1/1000"
+     },
+     {
+      "trait_type": "Origin",
+      "value": "Early Access"
+     }
+    ],
+    "description": "A digital collectible representing access to exclusive Nexus ecosystem features. Limited series.",
+    "image": "https://ipfs.io/ipfs/QmbTR1A6UpgcWWNWwQjyDGFTAL6FRx2NBJmuzGWXSmNqgQ",
+    "name": "Nexus Key #22125"
+   },
+   "owner": null,
+   "thumbnails": {
+    "250x250": "https://nft-prod.blockscout.com/optimism-mainnet/65508e0a460ed620451b9459a36cf0c77d93d517_250x250.gif",
+    "500x500": "https://nft-prod.blockscout.com/optimism-mainnet/65508e0a460ed620451b9459a36cf0c77d93d517_500x500.gif",
+    "60x60": "https://nft-prod.blockscout.com/optimism-mainnet/65508e0a460ed620451b9459a36cf0c77d93d517_60x60.gif",
+    "original": "https://nft-prod.blockscout.com/optimism-mainnet/65508e0a460ed620451b9459a36cf0c77d93d517_original.gif"
+   },
+   "token": {
+    "address_hash": "0x040ff12232349eF2571F08042fE499954973802e",
+    "circulating_market_cap": null,
+    "circulating_supply": null,
+    "decimals": null,
+    "exchange_rate": null,
+    "holders_count": "0",
+    "icon_url": null,
+    "name": "evmhub",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "evmhub",
+    "total_supply": "996",
+    "type": "ERC-721",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": null
+   },
+   "token_type": "ERC-721",
+   "value": "1"
+  },
+  {
+   "animation_media_type": null,
+   "animation_url": null,
+   "external_app_url": null,
+   "id": "469",
+   "image_media_type": null,
+   "image_url": "https://dweb.link/ipfs/QmNxet7XDuRu63VXgMpzHnqutCmtXs7KesKHxN6E6BULvP/1.webp",
+   "is_unique": null,
+   "media_type": "image/webp",
+   "media_url": "ipfs://QmNxet7XDuRu63VXgMpzHnqutCmtXs7KesKHxN6E6BULvP/1.webp",
+   "metadata": {
+    "attributes": [
+     {
+      "trait_type": "Trait Count",
+      "value": "0"
+     }
+    ],
+    "compiler": "nfts2me.com",
+    "description": "A commemorative NFT to mark our journey towards mainnet.",
+    "image": "ipfs://QmNxet7XDuRu63VXgMpzHnqutCmtXs7KesKHxN6E6BULvP/1.webp",
+    "name": "Path to Base Mainnet #469"
+   },
+   "owner": null,
+   "thumbnails": {
+    "250x250": "https://nft-prod.blockscout.com/optimism-mainnet/c3590f3cf9af2f3294d439d6cc35f05acb445167_250x250.webp",
+    "500x500": "https://nft-prod.blockscout.com/optimism-mainnet/c3590f3cf9af2f3294d439d6cc35f05acb445167_500x500.webp",
+    "60x60": "https://nft-prod.blockscout.com/optimism-mainnet/c3590f3cf9af2f3294d439d6cc35f05acb445167_60x60.webp",
+    "original": "https://nft-prod.blockscout.com/optimism-mainnet/c3590f3cf9af2f3294d439d6cc35f05acb445167_original.webp"
+   },
+   "token": {
+    "address_hash": "0x162039c40479cE339F7f1f0Fc2EFB0Fb4867FF7e",
+    "circulating_market_cap": null,
+    "circulating_supply": null,
+    "decimals": null,
+    "exchange_rate": null,
+    "holders_count": "22",
+    "icon_url": null,
+    "name": "Path to Base Mainnet",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "base",
+    "total_supply": "720",
+    "type": "ERC-721",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": null
+   },
+   "token_type": "ERC-721",
+   "value": "1"
+  },
+  {
+   "animation_media_type": null,
+   "animation_url": null,
+   "external_app_url": null,
+   "id": "2849",
+   "image_media_type": null,
+   "image_url": null,
+   "is_unique": null,
+   "media_type": null,
+   "media_url": null,
+   "metadata": null,
+   "owner": null,
+   "thumbnails": null,
+   "token": {
+    "address_hash": "0x00e3aA03e47c32397a94509E50B0558988C0D04E",
+    "circulating_market_cap": null,
+    "circulating_supply": null,
+    "decimals": null,
+    "exchange_rate": null,
+    "holders_count": "2296",
+    "icon_url": null,
+    "name": "L2 NFT OG",
+    "new_ui_multiplier": null,
+    "reputation": "ok",
+    "symbol": "L2NFTOG",
+    "total_supply": "2850",
+    "type": "ERC-721",
+    "ui_multiplier": null,
+    "ui_multiplier_effective_at": null,
+    "volume_24h": null
+   },
+   "token_type": "ERC-721",
+   "value": "1"
+  }
+ ],
+ "next_page_params": null
+}

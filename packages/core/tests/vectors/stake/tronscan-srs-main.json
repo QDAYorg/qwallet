@@ -1,0 +1,1180 @@
+{
+"recorded": "2026-11-14, GET https://apilist.tronscanapi.com/api/pagewitness?witnesstype=0&start=0&limit=160 (only the fields the wallet reads, plus ranking)",
+"total": 446,
+"data": [
+{
+"address": "TJvaAeFb8Lykt9RQcVyyTFN2iDvGMuyD4M",
+"name": "Poloniex",
+"url": "https://poloniex.com/",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TJvaAeFb8Lykt9RQcVyyTFN2iDvGMuyD4M.png",
+"ranking": 1,
+"witnessType": 1
+},
+{
+"address": "TGydWLsWzUnYG6fPvrVeMSs1UJBTTFgXY3",
+"name": "Tron  Inc.",
+"url": "https://t.network",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TGydWLsWzUnYG6fPvrVeMSs1UJBTTFgXY3.png",
+"ranking": 2,
+"witnessType": 1
+},
+{
+"address": "TTW663tQYJTTCtHh6DWKAfexRhPMf2DxQ1",
+"name": "TRONALLIANCE",
+"url": "http://tronalliance.org",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TTW663tQYJTTCtHh6DWKAfexRhPMf2DxQ1.png",
+"ranking": 3,
+"witnessType": 1
+},
+{
+"address": "TJBtdYunmQkeK5KninwgcjuK1RPDhyUWBZ",
+"name": "JD Investment",
+"url": "",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TJBtdYunmQkeK5KninwgcjuK1RPDhyUWBZ.png",
+"ranking": 4,
+"witnessType": 1
+},
+{
+"address": "TCZvvbn4SCVyNhCAt1L8Kp1qk5rtMiKdBB",
+"name": "Crypto Labs",
+"url": "",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TCZvvbn4SCVyNhCAt1L8Kp1qk5rtMiKdBB.png",
+"ranking": 5,
+"witnessType": 1
+},
+{
+"address": "TGJBjL8wmRVyRStkghnhcVNYYgn6Yjno6X",
+"name": "BlockAnalysis",
+"url": "",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TGJBjL8wmRVyRStkghnhcVNYYgn6Yjno6X.png",
+"ranking": 6,
+"witnessType": 1
+},
+{
+"address": "TN2W4cc7a4dsYyTLiLMWa9m7jVpdLjGvYs",
+"name": "HTX.COM",
+"url": "https://www.htx.com/",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TN2W4cc7a4dsYyTLiLMWa9m7jVpdLjGvYs.png",
+"ranking": 7,
+"witnessType": 1
+},
+{
+"address": "TC6qGw3d6h25gjcM64KLuZn1cznNi5NR6t",
+"name": "Crypto Innovation Fund",
+"url": "",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TC6qGw3d6h25gjcM64KLuZn1cznNi5NR6t.png",
+"ranking": 8,
+"witnessType": 1
+},
+{
+"address": "TQ4bh4nQknQp33vuf1mUAKu5M5TWW8cTAD",
+"name": "Intelligence Quant",
+"url": "",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TQ4bh4nQknQp33vuf1mUAKu5M5TWW8cTAD.png",
+"ranking": 9,
+"witnessType": 1
+},
+{
+"address": "TDpt9adA6QidL1B1sy3D8NC717C6L5JxFo",
+"name": "Chain Cloud",
+"url": "",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TDpt9adA6QidL1B1sy3D8NC717C6L5JxFo.png",
+"ranking": 10,
+"witnessType": 1
+},
+{
+"address": "TQopP5GM68QoqLzpz8YReDfSoCMkvwcZYd",
+"name": "cryptoAI",
+"url": "https://cryptoai.com",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TQopP5GM68QoqLzpz8YReDfSoCMkvwcZYd.png",
+"ranking": 11,
+"witnessType": 1
+},
+{
+"address": "TSMC4YzUSfySfqKuFnJbYyU3W6PBebBk2E",
+"name": "Smart Consensus",
+"url": "",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TSMC4YzUSfySfqKuFnJbYyU3W6PBebBk2E.png",
+"ranking": 12,
+"witnessType": 1
+},
+{
+"address": "TAAdjpNYfeJ2edcETNpad1QpQWJfyBdB9V",
+"name": "Ant Investment Group",
+"url": "",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TAAdjpNYfeJ2edcETNpad1QpQWJfyBdB9V.png",
+"ranking": 13,
+"witnessType": 1
+},
+{
+"address": "TVFKwzE8qeETLaZEHMx2tjEsdnujAgAWaA",
+"name": "BlockchainOrg",
+"url": "http://blockchain.org",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TVFKwzE8qeETLaZEHMx2tjEsdnujAgAWaA.png",
+"ranking": 14,
+"witnessType": 1
+},
+{
+"address": "TNajWcLPBuxKmCVT8DZh7Xs4X9Bkme9poG",
+"name": "NeuralNodes",
+"url": "",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TNajWcLPBuxKmCVT8DZh7Xs4X9Bkme9poG.png",
+"ranking": 15,
+"witnessType": 1
+},
+{
+"address": "TMafrJCuNoYq3mg9dDThfg7c9VP6enZN6j",
+"name": "metaverse home",
+"url": "",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TMafrJCuNoYq3mg9dDThfg7c9VP6enZN6j.png",
+"ranking": 16,
+"witnessType": 1
+},
+{
+"address": "TFXHSwdMruwXk18r8s5LpJuMiiPxUn2XMV",
+"name": "OrionMind",
+"url": "",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TFXHSwdMruwXk18r8s5LpJuMiiPxUn2XMV.png",
+"ranking": 17,
+"witnessType": 1
+},
+{
+"address": "TTMNxTmRpBZnjtUnohX84j25NLkTqDga7j",
+"name": "TronSpark",
+"url": "https://tronspark.com",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TTMNxTmRpBZnjtUnohX84j25NLkTqDga7j.png",
+"ranking": 18,
+"witnessType": 1
+},
+{
+"address": "TGyrSc9ZmTdbYziuk1SKEmdtCdETafewJ9",
+"name": "Luganodes",
+"url": "https://luganodes.com",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TGyrSc9ZmTdbYziuk1SKEmdtCdETafewJ9.png",
+"ranking": 19,
+"witnessType": 1
+},
+{
+"address": "TH7Fe1W8CcLeqN4LGfqX1R9EpsnrJBQJij",
+"name": "P2P.ORG",
+"url": "https://www.p2p.org",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TH7Fe1W8CcLeqN4LGfqX1R9EpsnrJBQJij.png",
+"ranking": 20,
+"witnessType": 1
+},
+{
+"address": "TTxrh32VJveqiYRwbLEX2wLTMFCfbpAUQj",
+"name": "OKX Earn",
+"url": "https://www.okx.com/earn/home",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TTxrh32VJveqiYRwbLEX2wLTMFCfbpAUQj.png",
+"ranking": 21,
+"witnessType": 1
+},
+{
+"address": "TKSXDA8HfE9E1y39RczVQ1ZascUEtaSToF",
+"name": "CryptoChain",
+"url": "http://cryptochain.network",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TKSXDA8HfE9E1y39RczVQ1ZascUEtaSToF.png",
+"ranking": 22,
+"witnessType": 1
+},
+{
+"address": "TTcYhypP8m4phDhN6oRexz2174zAerjEWP",
+"name": "CryptoGuyInZA",
+"url": "https://www.cryptoguyinza.co.za/",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TTcYhypP8m4phDhN6oRexz2174zAerjEWP.png",
+"ranking": 23,
+"witnessType": 1
+},
+{
+"address": "TLyqzVGLV1srkB7dToTAEqgDSfPtXRJZYH",
+"name": "Binance Staking",
+"url": "https://www.binance.com/en/staking",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TLyqzVGLV1srkB7dToTAEqgDSfPtXRJZYH.png",
+"ranking": 24,
+"witnessType": 1
+},
+{
+"address": "TLG2B6w4K18HSnje7udYvqMMdJYQ9uYxjJ",
+"name": "Nansen_ai",
+"url": "https://nansen.ai",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TLG2B6w4K18HSnje7udYvqMMdJYQ9uYxjJ.png",
+"ranking": 25,
+"witnessType": 1
+},
+{
+"address": "TNeEwWHXLLUgEtfzTnYN8wtVenGxuMzZCE",
+"name": "OKCoinJapan",
+"url": "https://okcoin.jp/",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TNeEwWHXLLUgEtfzTnYN8wtVenGxuMzZCE.png",
+"ranking": 26,
+"witnessType": 1
+},
+{
+"address": "TBsyKdNsCKNXLgvneeUJ3rbXgWSgk6paTM",
+"name": "Kraken",
+"url": "https://www.kraken.com/institutions/staking",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TBsyKdNsCKNXLgvneeUJ3rbXgWSgk6paTM.png",
+"ranking": 27,
+"witnessType": 1
+},
+{
+"address": "TAHg5zi2ejWeWiE6bqtDT9vfbH3zNTWrfA",
+"name": "TRXUltra",
+"url": "https://trxultra.org",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TAHg5zi2ejWeWiE6bqtDT9vfbH3zNTWrfA.png",
+"ranking": 28,
+"witnessType": 2
+},
+{
+"address": "TMG95kirH4cKW5GnKoCcCye1dBqbt77yGu",
+"name": "MinerGate",
+"url": "https://minergate.com",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TMG95kirH4cKW5GnKoCcCye1dBqbt77yGu.png",
+"ranking": 29,
+"witnessType": 2
+},
+{
+"address": "TQzd66b9EFVHJfZK5AmiVhBjtJvXGeSPPZ",
+"name": "Kiln_Staking",
+"url": "https://kiln.fi",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TQzd66b9EFVHJfZK5AmiVhBjtJvXGeSPPZ.png",
+"ranking": 30,
+"witnessType": 2
+},
+{
+"address": "TFVbitAYTaTi4ETJRNax8AtWnctPFMs6M3",
+"name": "https://tronlucky.com",
+"url": "https://tronlucky.com",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TFVbitAYTaTi4ETJRNax8AtWnctPFMs6M3.png",
+"ranking": 31,
+"witnessType": 2
+},
+{
+"address": "TFqEaQBVpJmc6y6sbvXgzu9zsXL1pTKw47",
+"name": "Trust_Nodes",
+"url": "https://trustwallet.com",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TFqEaQBVpJmc6y6sbvXgzu9zsXL1pTKw47.png",
+"ranking": 32,
+"witnessType": 2
+},
+{
+"address": "TAQpCTFeJvwdWf6MQZtXXkzWrTS9aymshb",
+"name": "Abra Capital Management",
+"url": "https://valkyrieinvest.com",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TAQpCTFeJvwdWf6MQZtXXkzWrTS9aymshb.png",
+"ranking": 33,
+"witnessType": 2
+},
+{
+"address": "TNq7jKkTfFEvGXeqqZR5nk6wFse31wXv8B",
+"name": "miPool",
+"url": "https://mipool.one",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TNq7jKkTfFEvGXeqqZR5nk6wFse31wXv8B.png",
+"ranking": 34,
+"witnessType": 2
+},
+{
+"address": "TKV775LjfpGbCWqhjy3xt4tk9sceLXxyvP",
+"name": "CryptoprocessingByCoinsPaid",
+"url": "https://cryptoprocessing.com/",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TKV775LjfpGbCWqhjy3xt4tk9sceLXxyvP.png",
+"ranking": 35,
+"witnessType": 2
+},
+{
+"address": "TV9QitxEJ3pdiAUAfJ2QuPxLKp9qTTR3og",
+"name": "BitGuild",
+"url": "https://www.bitguild.com",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TV9QitxEJ3pdiAUAfJ2QuPxLKp9qTTR3og.png",
+"ranking": 36,
+"witnessType": 2
+},
+{
+"address": "TQFemZuyBZKaaARRDuDfvDvQsdpDb9Qt7v",
+"name": "Coinone",
+"url": "https://node.coinone.co.kr",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TQFemZuyBZKaaARRDuDfvDvQsdpDb9Qt7v.png",
+"ranking": 37,
+"witnessType": 2
+},
+{
+"address": "TCEo1hMAdaJrQmvnGTCcGT2LqrGU4N7Jqf",
+"name": "TRONScan",
+"url": "https://tronscan.org",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TCEo1hMAdaJrQmvnGTCcGT2LqrGU4N7Jqf.png",
+"ranking": 38,
+"witnessType": 2
+},
+{
+"address": "TDD97yguPESTpcrJMqU6h2ozZbibv4Vaqm",
+"name": "Cryptomus",
+"url": "https://cryptomus.com/",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TDD97yguPESTpcrJMqU6h2ozZbibv4Vaqm.png",
+"ranking": 39,
+"witnessType": 2
+},
+{
+"address": "TVa6MF7SgZa8PToLoQ9PNq6KQHyTXLBz1p",
+"name": "KryptoKnight",
+"url": "http://krypto-knight.us/",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TVa6MF7SgZa8PToLoQ9PNq6KQHyTXLBz1p.png",
+"ranking": 40,
+"witnessType": 2
+},
+{
+"address": "TNaJADoq1u2atryP1ZzwvmEE4ZBELXfMqw",
+"name": "callmeSR",
+"url": "http://zempty.peiwo.cn/",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TNaJADoq1u2atryP1ZzwvmEE4ZBELXfMqw.png",
+"ranking": 41,
+"witnessType": 2
+},
+{
+"address": "TL48TNFjeeLkFxNWD65KaePyzmTuVeJA7b",
+"name": "https://klever.io",
+"url": "https://klever.io",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TL48TNFjeeLkFxNWD65KaePyzmTuVeJA7b.png",
+"ranking": 42,
+"witnessType": 2
+},
+{
+"address": "TKPepDpU2FfagEFRy4eaN2MTevWjpzDNmT",
+"name": "BinanceStaking",
+"url": "https://www.binance.com/en/staking",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TKPepDpU2FfagEFRy4eaN2MTevWjpzDNmT.png",
+"ranking": 43,
+"witnessType": 2
+},
+{
+"address": "TGzz8gjYiYRqpfmDwnLxfgPuLVNmpCswVp",
+"name": "Sesameseed",
+"url": "https://www.sesameseed.org",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TGzz8gjYiYRqpfmDwnLxfgPuLVNmpCswVp.png",
+"ranking": 44,
+"witnessType": 2
+},
+{
+"address": "TWkpg1ZQ4fTv7sj41zBUTMo1kuJEUWTere",
+"name": "TRONLink",
+"url": "https://tronlink.org",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TWkpg1ZQ4fTv7sj41zBUTMo1kuJEUWTere.png",
+"ranking": 45,
+"witnessType": 2
+},
+{
+"address": "TCot7EFnbvCqAyboVyRBSEL15nfBQiwrVq",
+"name": "firefox_fun",
+"url": "https://web.firefox.fun",
+"ranking": 46,
+"witnessType": 2
+},
+{
+"address": "TWVVi4x2QNhRJyhqa7qrwM4aSXnXoUDDwY",
+"name": "Brutus_Tron_Staking",
+"url": "https://www.brutustoken.com",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TWVVi4x2QNhRJyhqa7qrwM4aSXnXoUDDwY.png",
+"ranking": 47,
+"witnessType": 2
+},
+{
+"address": "TE7hnUtWRRBz3SkFrX8JESWUmEvxxAhoPt",
+"name": "TronWalletMe",
+"url": "https://www.tronwallet.me/",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TE7hnUtWRRBz3SkFrX8JESWUmEvxxAhoPt.png",
+"ranking": 48,
+"witnessType": 2
+},
+{
+"address": "TPWan2jFh4JNaFaNozRSC2c3X7bELpCHzu",
+"name": "https://tronsyolo.com",
+"url": "https://tronsyolo.com",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TPWan2jFh4JNaFaNozRSC2c3X7bELpCHzu.png",
+"ranking": 49,
+"witnessType": 2
+},
+{
+"address": "TA43K3sTFYstnRu5ku7DtyzjsR4MLdUgEu",
+"name": "TronMacau",
+"url": "https://www.tronmacau.com",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TA43K3sTFYstnRu5ku7DtyzjsR4MLdUgEu.png",
+"ranking": 50,
+"witnessType": 2
+},
+{
+"address": "TLUDH2XF9VeN21gxDZopQ5z7L9dUyRWAYn",
+"name": "MCDEX001",
+"url": "https://app.mcdex.io/trade/00001/?chainId=42161",
+"ranking": 51,
+"witnessType": 2
+},
+{
+"address": "TVGAM39FrwMFcyCZ4aZEE46CvEd9Adgbeo",
+"name": "GuardaWallet",
+"url": "https://guarda.com/",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TVGAM39FrwMFcyCZ4aZEE46CvEd9Adgbeo.png",
+"ranking": 52,
+"witnessType": 2
+},
+{
+"address": "THdqVXW5dxgDF2UZGTJARdnpaQ6WAAA7S1",
+"name": "FeeSaver",
+"url": "https://feesaver.com/",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/THdqVXW5dxgDF2UZGTJARdnpaQ6WAAA7S1.png",
+"ranking": 53,
+"witnessType": 2
+},
+{
+"address": "TBXB5tobBPCFkC8ihFDBWjaiwW2iSpzSfr",
+"name": "TRONVIETNAM",
+"url": "https://www.tronvietnam.com/",
+"ranking": 54,
+"witnessType": 2
+},
+{
+"address": "TWb93mTXSGqThvHyJ8gEf7zSQyYkMTAjgV",
+"name": "TuruGlobal_SR",
+"url": "https://turuglobal.com/",
+"ranking": 55,
+"witnessType": 2
+},
+{
+"address": "TNi4Dh1SJMdWwjxgtuuNtvn8Wvv3igFkUP",
+"name": "https://tronbank.pro",
+"url": "https://tronbank.pro",
+"ranking": 56,
+"witnessType": 2
+},
+{
+"address": "TYVJ8JuQ6ctzCa2u79MFmvvNQ1U2tYQEUM",
+"name": "TRON-ONE",
+"url": "http://tronone.com",
+"ranking": 57,
+"witnessType": 2
+},
+{
+"address": "TRp2L4cxY26RETmfZLGk5sJj9c52EfpNLC",
+"name": "https://x.com/qwer151261?s=11",
+"url": "https://x.com/qwer151261?s=11",
+"ranking": 58,
+"witnessType": 2
+},
+{
+"address": "TMAqheVWMaNm15UJTNgasEVpJ7YHYiZVZ8",
+"name": "Allnodes.com ⚡️ 0% fees",
+"url": "https://www.allnodes.com/trx/staking",
+"ranking": 59,
+"witnessType": 2
+},
+{
+"address": "TN2MEB71iox2mDwwngdTrUyUZXeENcb79F",
+"name": "SR-TRON-Europe",
+"url": "https://www.tron-europe.org",
+"ranking": 60,
+"witnessType": 2
+},
+{
+"address": "TNMcBfKauBykfamL2YkE8WFNDUBmahQzYx",
+"name": "Newpool-TRON",
+"url": "https://tron.newdex.one",
+"ranking": 61,
+"witnessType": 2
+},
+{
+"address": "TUD4YXYdj2t1gP5th3A7t97mx1AUmrrQRt",
+"name": "TRONGrid",
+"url": "https://www.trongrid.io",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TUD4YXYdj2t1gP5th3A7t97mx1AUmrrQRt.png",
+"ranking": 62,
+"witnessType": 2
+},
+{
+"address": "TWvncFqyDfMcKfjsx4hvoWwhJfF5yKMZcU",
+"name": "http://foo.bar",
+"url": "http://foo.bar",
+"ranking": 63,
+"witnessType": 2
+},
+{
+"address": "TA31NvjYtYm8kTKHy2XcBvRRRubptFUWuw",
+"name": "Apirone",
+"url": "https://apirone.com/staking",
+"ranking": 64,
+"witnessType": 2
+},
+{
+"address": "TCqca3v9CDSydN4bWr3u79yEyYdmbxa54Y",
+"name": "StakeBowlNode",
+"url": "https://stakebowl.io",
+"ranking": 65,
+"witnessType": 2
+},
+{
+"address": "TWGGB35HUudizmcLheQN7kANDnD8KfgKkK",
+"name": "TRON-Family",
+"url": "https://www.tron-family.de",
+"ranking": 66,
+"witnessType": 2
+},
+{
+"address": "TGj1Ej1qRzL9feLTLhjwgxXF4Ct6GTWg2U",
+"name": "Skypeople",
+"url": "http://www.skypeople.co.kr",
+"ranking": 67,
+"witnessType": 2
+},
+{
+"address": "TGfUjDNr5Huk8DumHfmzY2ksE6RRYpuGLG",
+"name": "BeatzCoin",
+"url": "https://www.beatzcoin.io/",
+"ranking": 68,
+"witnessType": 2
+},
+{
+"address": "TRSMQteQDRt4kHoaQ8uU24WHPrTsDTZEVR",
+"name": "Prospective_LLc",
+"url": "https://prospective.world",
+"ranking": 69,
+"witnessType": 2
+},
+{
+"address": "TRXDEXMoaAprSGJSwKanEUBqfQjvQEDuaw",
+"name": "TrxDexCom",
+"url": "https://github.com/trondex/",
+"ranking": 70,
+"witnessType": 2
+},
+{
+"address": "TSNbzxac4WhxN91XvaUfPTKP2jNT18mP6T",
+"name": "BitTorrent",
+"url": "https://www.bittorrent.com/",
+"ranking": 71,
+"witnessType": 2
+},
+{
+"address": "TK4qxwmq8nDeymtjxzXMkPzq4Gsb39fkLu",
+"name": "Activ8Coin",
+"url": "https://activ8coin.com",
+"ranking": 72,
+"witnessType": 2
+},
+{
+"address": "TV6qcwSp38uESiDczxxb7zbJX1h2LfDs78",
+"name": "TronsTronics",
+"url": "",
+"ranking": 73,
+"witnessType": 2
+},
+{
+"address": "TMxmWh1MEcyyHiNq2aBbHAbzyiGdXrF9V7",
+"name": "PawPaymentsHW1",
+"url": "https://pawpayments.com",
+"ranking": 74,
+"witnessType": 2
+},
+{
+"address": "TDGmmTC7xDgQGwH4FYRGuE7SFH2MePHYeH",
+"name": "TeamTronics",
+"url": "https://www.tronics.io/",
+"ranking": 75,
+"witnessType": 2
+},
+{
+"address": "TTjacDH5PL8hpWirqU7HQQNZDyF723PuCg",
+"name": "NEOPLY-Staking",
+"url": "https://www.neoply.com",
+"ranking": 76,
+"witnessType": 2
+},
+{
+"address": "TEKUPpjTMKWw9LJZ9YJ4enhCjAmVXSL7M6",
+"name": "lianjinshu",
+"url": "http://www.lianjinshu.com",
+"ranking": 77,
+"witnessType": 2
+},
+{
+"address": "TFA1qpUkQ1yBDw4pgZKx25wEZAqkjGoZo1",
+"name": "JustinSunTron",
+"url": "https://twitter.com/justinsuntron",
+"ranking": 78,
+"witnessType": 2
+},
+{
+"address": "TGcwj4sP1iiSwMrMEPmDw43J1V3CehK7rM",
+"name": "TronBid_Energy_MarketPlace",
+"url": "https://tronbid.com",
+"ranking": 79,
+"witnessType": 2
+},
+{
+"address": "TY65QiDt4hLTMpf3WRzcX357BnmdxT2sw9",
+"name": "uTorrent",
+"url": "https://www.utorrent.com/",
+"ranking": 80,
+"witnessType": 2
+},
+{
+"address": "TCoinepWiWHaeyB7tCnebrmuB9k1WeJrhu",
+"name": "coinepay",
+"url": "https://www.coinepay.net",
+"ranking": 81,
+"witnessType": 2
+},
+{
+"address": "TSbhZijH2t7Qn1UAHAu7PBHQdVAvRwSyYr",
+"name": "Intergalactic-Gaming",
+"url": "https://www.iggalaxy.com",
+"ranking": 82,
+"witnessType": 2
+},
+{
+"address": "TVMP5r12ymtNerq5KB4E8zAgLDmg2FqsEG",
+"name": "CryptoGirls",
+"url": "https://www.cryptogirls.ro/",
+"ranking": 83,
+"witnessType": 2
+},
+{
+"address": "TBzwNEE7D3DdTB4wALiSBaMmpSK7jdoxYF",
+"name": "TRONSiliconValley",
+"url": "https://WINTokenGames.com",
+"ranking": 84,
+"witnessType": 2
+},
+{
+"address": "TA5KfFoKDdoiSDgNzzH8HUSs4zJtFwqFit",
+"name": "Trust_Wallet",
+"url": "https://trustwallet.com",
+"ranking": 85,
+"witnessType": 2
+},
+{
+"address": "TFDEzwPqeyKyYGQrXtUTJqiLNKCqBHhVi6",
+"name": "TronCommunityGroup",
+"url": "",
+"ranking": 86,
+"witnessType": 2
+},
+{
+"address": "TKKyKpkxSG6FTXXZn7p5pMcoCE6p9D2X1F",
+"name": "Moonstake",
+"url": "https://moonstake.io/",
+"ranking": 87,
+"witnessType": 2
+},
+{
+"address": "TVMwGfdDz58VvM7yTzGMWWSHsmofSxa9jH",
+"name": "Metamask",
+"url": "https://metamask.io",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TVMwGfdDz58VvM7yTzGMWWSHsmofSxa9jH.png",
+"ranking": 88,
+"witnessType": 2
+},
+{
+"address": "TKV52nvtpLe5uapeTabyAYANMQYBXPGVds",
+"name": "TronKorea",
+"url": "http://tronkorea.io",
+"ranking": 89,
+"witnessType": 2
+},
+{
+"address": "TJDziZkvjTbHKpniRf6ySveef77zv7rjBW",
+"name": "https://api.zft.plus/",
+"url": "https://api.zft.plus/",
+"ranking": 90,
+"witnessType": 2
+},
+{
+"address": "TQwqK8LhHGria5gkkfCVqQfE5mSwpvdp3B",
+"name": "Tron-Society",
+"url": "https://tron-society.com",
+"ranking": 91,
+"witnessType": 2
+},
+{
+"address": "TJX72VYuxFRpQ1TWNCUxknQ6gnpAv9tUTe",
+"name": "ConstitutionDAO",
+"url": "https://www.constitutiondao.com",
+"ranking": 92,
+"witnessType": 2
+},
+{
+"address": "TWT3B6F9U68PrHddyoMpE1XhTvYEAHHdLA",
+"name": "JSBFoundation",
+"url": "https://jsb.foundation/",
+"ranking": 93,
+"witnessType": 2
+},
+{
+"address": "TEDJddHqRN6jsh7Dm92rHdvoh3Geqb81jX",
+"name": "https://www.8host.com/",
+"url": "https://www.8host.com/",
+"ranking": 94,
+"witnessType": 2
+},
+{
+"address": "TAXZHpzFwGdqMzF7w8KkFhWkikGY12yUpk",
+"name": "https://dexnode.net",
+"url": "https://dexnode.net",
+"ranking": 95,
+"witnessType": 2
+},
+{
+"address": "TSzoLaVCdSNDpNxgChcFt9rSRF5wWAZiR4",
+"name": "TRXMarket",
+"url": "http://trx.market",
+"ranking": 96,
+"witnessType": 2
+},
+{
+"address": "TNQeGSCCK28cXVNCL8KHQ7mMx8pzBgz7sT",
+"name": "KuailianPayments",
+"url": "https://kuailiandp.com/",
+"ranking": 97,
+"witnessType": 2
+},
+{
+"address": "TGnTYAB6XjLWoAGYXmDoLeLeX9X59JFBVK",
+"name": "https://cobo.com",
+"url": "https://cobo.com",
+"ranking": 98,
+"witnessType": 2
+},
+{
+"address": "TPMGfspxLQGom8sKutrbHcDKtHjRHFbGKw",
+"name": "Infinity-Stones",
+"url": "https://infstones.io/",
+"ranking": 99,
+"witnessType": 2
+},
+{
+"address": "TWQFDB9By1JJexx5VqiJEWbBA9dtiMmphG",
+"name": "ByteDance",
+"url": "",
+"ranking": 100,
+"witnessType": 2
+},
+{
+"address": "TZ1ZBqgZ8PUdEk6dxEYwyZCqxYwHj9PmS2",
+"name": "Metronix",
+"url": "https://metronix.imba-exchange.co",
+"ranking": 101,
+"witnessType": 2
+},
+{
+"address": "TMEQ4hu7DtLTHPn6qPsYktk1QGdTbAyTEK",
+"name": "Tron-Europe",
+"url": "https://www.Tron-Europe.com",
+"ranking": 102,
+"witnessType": 2
+},
+{
+"address": "TJKuAQAhZbcg6hw54B5fo4aE2fq5j78LTA",
+"name": "troncoin-nl",
+"url": "http://troncoin.nl",
+"ranking": 103,
+"witnessType": 2
+},
+{
+"address": "TJX4T7AgfkvWbNAyWTxhgXrJv6Yed6BgDx",
+"name": "TRON-MINING",
+"url": "https://www.tron-mining.com",
+"ranking": 104,
+"witnessType": 2
+},
+{
+"address": "TG519wQRpmBNSzVUiHVx6wkVZkLKmxTXxS",
+"name": "ALLE_Exchange",
+"url": "https://member.alleexchange.com",
+"ranking": 105,
+"witnessType": 2
+},
+{
+"address": "TJ2aDMgeipmoZRuUEru2ri8t7TGkxnm6qY",
+"name": "Huobi_pool",
+"url": "https://www.huobipool.com",
+"ranking": 106,
+"witnessType": 2
+},
+{
+"address": "TDGy2M9qWBepSHDEutWWxWd1JZfmAed3BP",
+"name": "CommunityNode",
+"url": "http://www.communitynode.org/",
+"ranking": 107,
+"witnessType": 2
+},
+{
+"address": "TEdtp37c9bLDZtJ7DoPcsRW7mxGVoyHVfN",
+"name": "https://quantag.academy",
+"url": "https://quantag.academy",
+"ranking": 108,
+"witnessType": 2
+},
+{
+"address": "TAS3kXwHFDbL8J7wQHwopVEfLT26XAWMiq",
+"name": "FruitToken",
+"url": "https://www.fruit.ws",
+"ranking": 109,
+"witnessType": 2
+},
+{
+"address": "TMXUSGrhhWctWwpVykCFPMAo9mQiGjaXGU",
+"name": "TRON-BENELUX",
+"url": "https://www.facebook.com/Tron-BENELUX-102409935185040",
+"ranking": 110,
+"witnessType": 2
+},
+{
+"address": "TEcqaqvew5eR3gBPeEhj4noHZ2e4aUT7SQ",
+"name": "KuCoin_Staking",
+"url": "https://www.kucoin.com/news/en-trx-soft-staking-official-rules-cash-back-investment-program-for-tron-trx-holding",
+"ranking": 111,
+"witnessType": 2
+},
+{
+"address": "TPoD5zksnpTDDW33RmAZ6BWEjdYPxW1WBC",
+"name": "Tron-Capital",
+"url": "https://www.instagram.com/originalstylee",
+"ranking": 112,
+"witnessType": 2
+},
+{
+"address": "TVkstdVtthhegUvWjeMgi3KfWr29S28baG",
+"name": "TRON-INDIA",
+"url": "https://tron.blocksindia.com/",
+"ranking": 113,
+"witnessType": 2
+},
+{
+"address": "TGqfuXr6yRBHFF8bbRduc5LRiGH1o4GmL4",
+"name": "CryptoPath",
+"url": "https://cryptopath.me",
+"ranking": 114,
+"witnessType": 2
+},
+{
+"address": "TSRmKPv8kvokcHKfLeySQ3gNHyYrAAXrnc",
+"name": "DAPPHOUSE",
+"url": "http://dapps.house",
+"ranking": 115,
+"witnessType": 2
+},
+{
+"address": "TPRxUBEakukBMwTScCHgvCPSBYk5UhfboJ",
+"name": "CryptoDivaSR",
+"url": "http://www.cryptodiva.io/",
+"ranking": 116,
+"witnessType": 2
+},
+{
+"address": "TVSdAnnZUdSH8gdeUgMPTht1mXmhtEXAN3",
+"name": "TRON-BOOM",
+"url": "https://www.tronspirit.com",
+"ranking": 117,
+"witnessType": 2
+},
+{
+"address": "TXnqPcy9zWHYyCiQ7Kmvt3aCx5jm9Qnq3e",
+"name": "TRON-Want",
+"url": "",
+"ranking": 118,
+"witnessType": 2
+},
+{
+"address": "TNkRSKWP7VvdrisTwC8iNzUV6MRoEJh6xx",
+"name": "Health-Port-EHR-Issuing-Account",
+"url": "https://healthport.io/",
+"ranking": 119,
+"witnessType": 2
+},
+{
+"address": "TNddBi3qJv26Ghqqd3qb97ERx47AwMWhR6",
+"name": "Segrith1",
+"url": "https://www.baggi.co/",
+"ranking": 120,
+"witnessType": 2
+},
+{
+"address": "TKHDVDgkb6XGS4cHX7nNFy74zswy5Vxr2a",
+"name": "BITXSTAKING",
+"url": "http://bitxstaking.com",
+"ranking": 121,
+"witnessType": 2
+},
+{
+"address": "TM2WoRPjYAWjJuR6QSZgaGWkr2qDP2d6sA",
+"name": "Tron-Man",
+"url": "http://tron-man.com/",
+"ranking": 122,
+"witnessType": 2
+},
+{
+"address": "TMAw9NSh6tVs7vLrm9Yo6tNx9hS8uVpnVm",
+"name": "Flower-DAO",
+"url": "https://twitter.com/FlowerDAO_V",
+"ranking": 123,
+"witnessType": 2
+},
+{
+"address": "TQhuVjZtmp6k4fPmGZLr4wyXdziCVSPkEX",
+"name": "Google Cloud",
+"url": "https://cloud.google.com/",
+"logoUrl": "https://cdn.tronscan.org/tronscan/sr/TQhuVjZtmp6k4fPmGZLr4wyXdziCVSPkEX.png",
+"ranking": 124,
+"witnessType": 2
+},
+{
+"address": "TSFb39rFQj58X1ct3cnypBK6aT5amCqHiZ",
+"name": "SmartContractMainWallet",
+"url": "http://hellocrypto.ltd",
+"ranking": 125,
+"witnessType": 2
+},
+{
+"address": "TTxt1K49riY6FvAkk84xJzBEBPtMbFa85M",
+"name": "BittrexStaking",
+"url": "https://global.bittrex.com/",
+"ranking": 126,
+"witnessType": 2
+},
+{
+"address": "TDhyFzPiCehQVv4wmYHPr41gJi5SKBHdRJ",
+"name": "TakeAndGive",
+"url": "https://tag.trustzone.id",
+"ranking": 127,
+"witnessType": 2
+},
+{
+"address": "TN8Y2ZztFHW3CrgPYQMK3BPp7VYiHKfvF9",
+"name": "SexTronsAndRocknRoll",
+"url": "https://twitter.com/TronsRocknRoll",
+"ranking": 128,
+"witnessType": 3
+},
+{
+"address": "TVrdyw1qCMzW59QycTytDXVbbXFDBgBj42",
+"name": "StakeBowl",
+"url": "https://stakebowl.io",
+"ranking": 129,
+"witnessType": 3
+},
+{
+"address": "TJPgacRkihkAxtsEgH3VY5R6fr8bqykf4j",
+"name": "TronHope",
+"url": "https://tronhope.org/",
+"ranking": 130,
+"witnessType": 3
+},
+{
+"address": "THYPk7Z72REsPrHtZkcwp9pWJadsPxp1UP",
+"name": "bitwirespool",
+"url": "https://www.beekuaibao.com",
+"ranking": 131,
+"witnessType": 3
+},
+{
+"address": "TLBfpfH8aQsvzXpFsD5SonUxtrf8CPFzQc",
+"name": "https://www.ltcgogo.ml",
+"url": "https://www.ltcgogo.ml",
+"ranking": 132,
+"witnessType": 3
+},
+{
+"address": "TT3ygYaojy9ZryyB9YxxnJX4XBPFvHqYnv",
+"name": "http://www.tronsbank.vip",
+"url": "http://www.tronsbank.vip",
+"ranking": 133,
+"witnessType": 3
+},
+{
+"address": "TUwgUNvVr3QPBVHgoEZvVw8K4a4QHkpvED",
+"name": "IDAONetworks",
+"url": "http://www.i-dao.io",
+"ranking": 134,
+"witnessType": 3
+},
+{
+"address": "TN9rYynDSPinTuvRg8G1TdrEjAc2f3X2dX",
+"name": "Tron-France",
+"url": "http://www.tron-france.com",
+"ranking": 135,
+"witnessType": 3
+},
+{
+"address": "TNmas2SUNGJ2R1jq4Sivya5nHDLYN9ggpG",
+"name": "TheLastMe",
+"url": "http://www.thelast.me",
+"ranking": 136,
+"witnessType": 3
+},
+{
+"address": "TS4vTdFRNJCHZex8j7bozAiRXGXvtRjhAF",
+"name": "TEAMHELIOS",
+"url": "https://teamhelios.org/",
+"ranking": 137,
+"witnessType": 3
+},
+{
+"address": "TRXhcpTyvFnpf9SdUdzsTXJg1JfYmkZZQB",
+"name": "hedgedCap",
+"url": "https://sites.google.com/view/tsuperrep",
+"ranking": 138,
+"witnessType": 3
+},
+{
+"address": "THWCmwMwtc97qDd1fqkeK8LBwSPgwTeq79",
+"name": "NEOPLY-TRON",
+"url": "https://www.neoply.com",
+"ranking": 139,
+"witnessType": 3
+},
+{
+"address": "TTENv9A7zf543xdVmnaon42SqsGGd7L7p8",
+"name": "Bankroll_Network",
+"url": "https://bankroll.network",
+"ranking": 140,
+"witnessType": 3
+},
+{
+"address": "TSoEtsYTqWjKZBobpzpZsB26rWa3Ck9KdH",
+"name": "https://twitter.com/yunwu5267?t=uVM-TiT4SQAzgFa-2Z6gUA&s=09",
+"url": "https://twitter.com/yunwu5267?t=uVM-TiT4SQAzgFa-2Z6gUA&s=09",
+"ranking": 141,
+"witnessType": 3
+},
+{
+"address": "TFcBLX6W4u7xAFYvcyUDEHT6Cy7GroVLfD",
+"name": "TRONbet",
+"url": "https://tronbet.com",
+"ranking": 142,
+"witnessType": 3
+},
+{
+"address": "TPrimoGth5oWUS9YRAC8S1h1jNu1Yf3TuG",
+"name": "PrimoGardensInc",
+"url": "https://www.primogardensinc.com",
+"ranking": 143,
+"witnessType": 3
+},
+{
+"address": "TEPP42EeJWy3bQ6a845ruSoDf64S8FJkLE",
+"name": "Paxful_Wallet",
+"url": "https://paxful.com/",
+"ranking": 144,
+"witnessType": 3
+},
+{
+"address": "TD4anu8auWfCDYqQpAEcLXVK6UgME9Jsid",
+"name": "TronSecure-Super-Representative",
+"url": "https://tronsecure.io",
+"ranking": 145,
+"witnessType": 3
+},
+{
+"address": "TCpUBHKNq8AXZuccdNt7cuVtLtcaGFmDV9",
+"name": "https://www.coinpayu.com/",
+"url": "https://www.coinpayu.com/",
+"ranking": 146,
+"witnessType": 3
+},
+{
+"address": "TUzEApori8CkTpCvTUT922NTq6K8jEkVH6",
+"name": "FlowerDAO",
+"url": "https://www.flower.dog",
+"ranking": 147,
+"witnessType": 3
+},
+{
+"address": "TTCrBKXyTCS2B5ktjivNtHiSyCPTCLWv3v",
+"name": "TronVietNam",
+"url": "https://www.tronvietnam.org",
+"ranking": 148,
+"witnessType": 3
+},
+{
+"address": "TAKFctfLwhcUwU7PPfijB35GzpPuiph2XE",
+"name": "oceanview",
+"url": "https://twitter.com/mr_oceanview",
+"ranking": 149,
+"witnessType": 3
+},
+{
+"address": "TH4nPzmbioavDew4GPxD4hHzsLXAetDFSA",
+"name": "https://tron.34rth.com/",
+"url": "https://tron.34rth.com/",
+"ranking": 150,
+"witnessType": 3
+},
+{
+"address": "TYftfpnCitoxju9rMYx6XNegUHmFoPMary",
+"name": "ReynaExchange",
+"url": "https://reyna.exchange/",
+"ranking": 151,
+"witnessType": 3
+},
+{
+"address": "TKYW4wDGg3FcaAR8cP8sbmiU8RdZwcK7Bz",
+"name": "WINTokenCommunity",
+"url": "https://WinTokenGames.com",
+"ranking": 152,
+"witnessType": 3
+},
+{
+"address": "TXd5uuk9wk6TCwbz3yUFhFXjdyaxffVs4Q",
+"name": "https://www.biconomy.com/",
+"url": "https://www.biconomy.com/",
+"ranking": 153,
+"witnessType": 3
+},
+{
+"address": "TEimkVEaQ7XH8LLwkvhZ8o3w5S7nF9B9te",
+"name": "InfiniTron",
+"url": "https://quantum-reach.digital",
+"ranking": 154,
+"witnessType": 3
+},
+{
+"address": "TLGLByGtUjKDF6LyNEVzUsvfEVmX2u3btg",
+"name": "STEX_TRX",
+"url": "https://www.stex.com",
+"ranking": 155,
+"witnessType": 3
+},
+{
+"address": "TVbttVPEYh6K99Zofi8VuYX6MrJDJ6FY44",
+"name": "Valkyrie Investments",
+"url": "https://valkyrieinvest.com",
+"ranking": 156,
+"witnessType": 3
+},
+{
+"address": "TLxcpCwAPTnBVYYrL7JeQCohnLVAfnyQQf",
+"name": "becometa",
+"url": "https://kryptowaluty.org.pl",
+"ranking": 157,
+"witnessType": 3
+},
+{
+"address": "TJSG3UZZKKANXNeUxzxR8CzY5G72EkChj7",
+"name": "CryptAPI",
+"url": "https://cryptapi.io",
+"ranking": 158,
+"witnessType": 3
+},
+{
+"address": "TMAbjAuefZqzJAyGhkn4AbWa3jinzcZtGc",
+"name": "MLG-Global",
+"url": "https://mlgblockchain.com",
+"ranking": 159,
+"witnessType": 3
+},
+{
+"address": "TGBnYeW24FC9zcVmV3T2Vrz21hJQrHWfJW",
+"name": "Swisstron",
+"url": "https://www.tron.buzz",
+"ranking": 160,
+"witnessType": 3
+}
+]
+}

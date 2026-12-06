@@ -1,0 +1,26 @@
+{
+ "items": [
+  {
+   "chainId": "43114",
+   "tokenAddress": "0x0e11d8d829989085eED704295c4d3269746760eb",
+   "tokenId": "9772",
+   "collectionName": "ZKFAIR AIRDROP",
+   "collectionSymbol": "ZKFAIR"
+  },
+  {
+   "chainId": "43114",
+   "tokenAddress": "0x5740f7b569503f74D54828EE90916B1Ed3f82EdC",
+   "tokenId": "36",
+   "collectionName": "Collection",
+   "collectionSymbol": "TN1"
+  },
+  {
+   "chainId": "43114",
+   "tokenAddress": "0xe517EfD2D07eF8D9Fc5E8C17683C1762DdCf579c",
+   "tokenId": "1",
+   "collectionName": "Dropys",
+   "collectionSymbol": "Dropys"
+  }
+ ],
+ "link": {}
+}

@@ -1,0 +1,90 @@
+{
+"recorded": "2026-11-14, GET https://nileapi.tronscan.org/api/pagewitness?witnesstype=0&start=0&limit=160 (only the fields the wallet reads, plus ranking)",
+"total": 860,
+"data": [
+{
+"address": "TJmka325yjJKeFpQDwKSQAoNwEyNGhsaEV",
+"name": "http://sr-8.com",
+"url": "http://sr-8.com",
+"ranking": 1,
+"witnessType": 1
+},
+{
+"address": "TKq6K1S2T1QSbNPXTRWaTAdBxxUvSWu63V",
+"name": "http://sr-9.com",
+"url": "http://sr-9.com",
+"ranking": 2,
+"witnessType": 1
+},
+{
+"address": "TBW2Zid35siEU8tWNmhgnJdKghYPLLi8bg",
+"name": "http://sr-10.com",
+"url": "http://sr-10.com",
+"ranking": 3,
+"witnessType": 1
+},
+{
+"address": "TGZw4WhCYJ93a2Lo2pc2vhdAarJTp15GqV",
+"name": "http://sr-11.com",
+"url": "http://sr-11.com",
+"ranking": 4,
+"witnessType": 1
+},
+{
+"address": "TQksq3erh9jFweRaqqhgrZ1pFQY96JfNYH",
+"name": "http://sr-13.com",
+"url": "http://sr-13.com",
+"ranking": 5,
+"witnessType": 1
+},
+{
+"address": "TFFLWM7tmKiwGtbh2mcz2rBssoFjHjSShG",
+"name": "http://sr-27.com",
+"url": "http://sr-27.com",
+"ranking": 6,
+"witnessType": 1
+},
+{
+"address": "TA4pHhHgobzSGH3CWPsZ5URNk3QkzUEggX",
+"name": "http://sr-6.com",
+"url": "http://sr-6.com",
+"ranking": 7,
+"witnessType": 1
+},
+{
+"address": "TPffmvjxEcvZefQqS7QYvL1Der3uiguikE",
+"name": "http://sr-26.com",
+"url": "http://sr-26.com",
+"ranking": 8,
+"witnessType": 1
+},
+{
+"address": "TZ7GK4q6DVrByQv7jky5SahiR1NUVVWDst",
+"name": "http://sr-22.com",
+"url": "http://sr-22.com",
+"ranking": 9,
+"witnessType": 1
+},
+{
+"address": "TCdQLBnLS1JpCgozsVrps2vywZq81FGFAp",
+"name": "http://sr-16.com",
+"url": "http://sr-16.com",
+"ranking": 10,
+"witnessType": 1
+},
+{
+"address": "TKGfpYxcaWC58fetvQdMAGrVfaehvbTPoC",
+"name": "http://sr-4.com",
+"url": "http://sr-4.com",
+"ranking": 11,
+"witnessType": 1
+},
+{
+"address": "THLaP4x967i7ZBqzVstneaA2ytDhZ6s3VM",
+"name": "http://sr-7.com",
+"url": "http://sr-7.com",
+"ranking": 12,
+"witnessType": 1
+}
+]
+}

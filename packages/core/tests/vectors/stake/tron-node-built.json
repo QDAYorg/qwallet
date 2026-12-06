@@ -1,0 +1,80 @@
+{
+ "owner": "TUEZSdKsoDHQMeZwihtdoBiN46zxhGWYdH",
+ "witnesses": [
+  "TJmka325yjJKeFpQDwKSQAoNwEyNGhsaEV",
+  "TKq6K1S2T1QSbNPXTRWaTAdBxxUvSWu63V"
+ ],
+ "freezeEnergy": {
+  "raw_data_hex": "0a0228c52208d1671c83c7030fb440e0cadab89d345a59083612550a34747970652e676f6f676c65617069732e636f6d2f70726f746f636f6c2e467265657a6542616c616e63655632436f6e7472616374121d0a1541c8599111f29c1e1e061265b4af93ea1f274ad78a10c0843d180170af89d7b89d34",
+  "txID": "88e8843e5f505674750a8f063613417264384654bc057a005b8b38cdbb1558ad",
+  "contract": {
+   "parameter": {
+    "value": {
+     "owner_address": "TUEZSdKsoDHQMeZwihtdoBiN46zxhGWYdH",
+     "frozen_balance": 1000000,
+     "resource": "ENERGY"
+    },
+    "type_url": "type.googleapis.com/protocol.FreezeBalanceV2Contract"
+   },
+   "type": "FreezeBalanceV2Contract"
+  }
+ },
+ "freezeBandwidth": {
+  "raw_data_hex": "0a0228c52208d1671c83c7030fb440e0cadab89d345a57083612530a34747970652e676f6f676c65617069732e636f6d2f70726f746f636f6c2e467265657a6542616c616e63655632436f6e7472616374121b0a1541c8599111f29c1e1e061265b4af93ea1f274ad78a10e0c65b70a88dd7b89d34",
+  "txID": "41ad62cb04694fc16f4c4be9ce065d7d4a4792592e49771f512112a331677fb4",
+  "contract": {
+   "parameter": {
+    "value": {
+     "owner_address": "TUEZSdKsoDHQMeZwihtdoBiN46zxhGWYdH",
+     "frozen_balance": 1500000
+    },
+    "type_url": "type.googleapis.com/protocol.FreezeBalanceV2Contract"
+   },
+   "type": "FreezeBalanceV2Contract"
+  }
+ },
+ "unfreezeEnergy": {
+  "raw_data_hex": "0a0228c622087be5e126b2d9a5d64098e2dab89d345a5b083712570a36747970652e676f6f676c65617069732e636f6d2f70726f746f636f6c2e556e667265657a6542616c616e63655632436f6e7472616374121d0a1541c8599111f29c1e1e061265b4af93ea1f274ad78a10c0843d180170d98ed7b89d34",
+  "txID": "46ce01480c51c72e79acd633ef5cd961e449ad69dde482889eeb6b0f4de15683",
+  "contract": {
+   "parameter": {
+    "value": {
+     "owner_address": "TUEZSdKsoDHQMeZwihtdoBiN46zxhGWYdH",
+     "unfreeze_balance": 1000000,
+     "resource": "ENERGY"
+    },
+    "type_url": "type.googleapis.com/protocol.UnfreezeBalanceV2Contract"
+   },
+   "type": "UnfreezeBalanceV2Contract"
+  }
+ },
+ "vote": {
+  "raw_data_hex": "0a0228c622087be5e126b2d9a5d64098e2dab89d345a860108041281010a30747970652e676f6f676c65617069732e636f6d2f70726f746f636f6c2e566f74655769746e657373436f6e7472616374124d0a1541c8599111f29c1e1e061265b4af93ea1f274ad78a12190a1541608e7e1c6f6dcc1679ea512503e41ca0254e0948100112190a15416c28585d13602ae332c5de6f73f8e50f697a196b1002708090d7b89d34",
+  "txID": "4f13b3cba6b52cb30d5856f5a0700b219d6922f6a3075384c8469471afca5fcd",
+  "contract": {
+   "parameter": {
+    "value": {
+     "owner_address": "TUEZSdKsoDHQMeZwihtdoBiN46zxhGWYdH",
+     "votes": [
+      {
+       "vote_address": "TJmka325yjJKeFpQDwKSQAoNwEyNGhsaEV",
+       "vote_count": 1
+      },
+      {
+       "vote_address": "TKq6K1S2T1QSbNPXTRWaTAdBxxUvSWu63V",
+       "vote_count": 2
+      }
+     ]
+    },
+    "type_url": "type.googleapis.com/protocol.VoteWitnessContract"
+   },
+   "type": "VoteWitnessContract"
+  }
+ },
+ "withdrawExpire": {
+  "Error": "class org.tron.core.exception.ContractValidateException : no unFreeze balance to withdraw "
+ },
+ "withdrawBalance": {
+  "Error": "class org.tron.core.exception.ContractValidateException : witnessAccount does not have any reward"
+ }
+}

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- QDAY: plain white behind the ink plus (the file keeps its old name so the adaptive icon needs no other change) -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android" android:shape="rectangle">
+  <solid android:color="#ffffff" />
+</shape>

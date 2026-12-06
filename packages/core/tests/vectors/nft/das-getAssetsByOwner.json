@@ -1,0 +1,62 @@
+{
+ "_note": "Not recorded: no keyless DAS server answered on 13.11.2026. Built by hand in the shape of Helius getAssetsByOwner (result field), with the Magic Eden mints of the same wallet.",
+ "total": 4,
+ "limit": 1000,
+ "page": 1,
+ "items": [
+  {
+   "interface": "V1_NFT",
+   "id": "E2Ut9B1A9Po7N1mJxr73FHUvrfDobRnU43JEGYWH5f1P",
+   "content": {
+    "$schema": "https://schema.metaplex.com/nft1.0.json",
+    "json_uri": "https://arweave.net/abc",
+    "files": [{ "uri": "https://www.arweave.net/jklMPnZaWCJvXvZe2OPC1pDPOTdvGmiw-VGkvr-C7GA?ext=png", "cdn_uri": "https://cdn.helius-rpc.com/cdn-cgi/image//https://www.arweave.net/jklMPnZaWCJvXvZe2OPC1pDPOTdvGmiw-VGkvr-C7GA?ext=png", "mime": "image/png" }],
+    "metadata": { "name": "Meerkat #6668", "symbol": "MMCC", "description": "Meerkat Millionaires Country Club" },
+    "links": { "image": "https://www.arweave.net/jklMPnZaWCJvXvZe2OPC1pDPOTdvGmiw-VGkvr-C7GA?ext=png", "external_url": "https://mmccsolana.com" }
+   },
+   "grouping": [{ "group_key": "collection", "group_value": "9Ep2qs3ydbNcSyyD3TEz5K5NLZqPWcqMy6ipggUW8Svt", "collection_metadata": { "name": "Meerkat Millionaires Country Club", "symbol": "MMCC" } }],
+   "compression": { "compressed": false },
+   "ownership": { "owner": "86xCnPeV69n6t3DnyGvkKobf9FdN2H9oiVDdaMpo2MMY" },
+   "burnt": false
+  },
+  {
+   "interface": "V1_NFT",
+   "id": "7jiqjnDxeKyTX1kvYz8JzHSPgEDCPYNVYpSFKzeV8bQy",
+   "content": {
+    "files": [],
+    "metadata": { "name": "Claim 500 JUP", "symbol": "", "description": "Visit jup-claim.top to claim your airdrop" },
+    "links": { "image": "https://example-airdrop.top/a.png" }
+   },
+   "grouping": [],
+   "compression": { "compressed": true },
+   "ownership": { "owner": "86xCnPeV69n6t3DnyGvkKobf9FdN2H9oiVDdaMpo2MMY" },
+   "burnt": false
+  },
+  {
+   "interface": "MplCoreAsset",
+   "id": "CoREENxT6tW1HoK8ypY1SxRMZTcVPm7R94rH4PZNhX7d",
+   "content": {
+    "files": [{ "uri": "https://arweave.net/core-image", "mime": "image/png" }],
+    "metadata": { "name": "Core Asset #1", "symbol": "CORE" },
+    "links": { "animation_url": "https://arweave.net/core-video.mp4" }
+   },
+   "grouping": [],
+   "compression": { "compressed": false },
+   "burnt": false
+  },
+  {
+   "interface": "FungibleToken",
+   "id": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "content": { "metadata": { "name": "USD Coin", "symbol": "USDC" }, "links": {} },
+   "grouping": [],
+   "compression": { "compressed": false },
+   "burnt": false
+  },
+  {
+   "interface": "ProgrammableNFT",
+   "id": "BURNt1111111111111111111111111111111111111",
+   "content": { "metadata": { "name": "Gone" }, "links": {} },
+   "burnt": true
+  }
+ ]
+}

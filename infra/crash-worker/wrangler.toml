@@ -1,0 +1,15 @@
+# QWallet error reports (opt-in in the apps), served as a Cloudflare Pages Functions project: the account has
+# no free Worker slots, and Pages Functions run the same code without one. Deploy from anywhere:
+#   npx --yes wrangler@4 pages deploy --cwd infra/crash-worker --branch main --commit-dirty=true
+# functions/report.ts → src/index.ts handles POST /report; public/_routes.json sends nothing else to the function.
+# The bucket is private (no r2.dev URL, no custom domain); the owner reads it with wrangler, see wallet/README.md.
+name = "qday-wallet-crash"
+pages_build_output_dir = "public"
+compatibility_date = "2026-10-01"
+
+[[r2_buckets]]
+binding = "REPORTS"
+bucket_name = "qday-wallet-crash"
+
+# Pages has no rate-limit binding: the function itself allows 6 reports per IP per minute and 60 per minute in
+# all (per instance), 8 KB per report and 2 MB per day in the bucket.
